@@ -138,7 +138,7 @@ sigsegv = cxx.find_library('sigsegv',
 		required: get_option('with-sigsegv'),
 		dirs: extraSearchPaths)
 
-libraries = [gmpxx, readline, buddy, sigsegv]
+libraries = [gmpxx, buddy, sigsegv]
 
 if readline.found()
 	conf.set('USE_READLINE', 1, description: 'use GNU readline command line editing library')
@@ -715,7 +715,8 @@ ioStuff_source = [
 	'src/IO_Stuff/directoryManager.cc',
 ]
 
-ioStuff = static_library('ioStuff', ioStuff_source, include_directories: ioStuff_includes)
+ioStuff = static_library('ioStuff', ioStuff_source, include_directories: ioStuff_includes,
+			 cpp_args: '-DLIBRARY_BUILD=_LB_LIBRARY')
 
 # ObjectSystem
 
@@ -1097,7 +1098,6 @@ libmaude_includes = include_directories(
 	'src/Parser',
 	'src/ObjectSystem',
 	'src/S_Theory',
-	'ltsmod',
 )
 
 # Dependency for other Meson projects using this library
@@ -1115,10 +1115,17 @@ endif
 
 #
 ## The Maude interpreter using the library
+#
+# IO_Manager is compiled again with the _LB_EXCUTABLE flag to
+# replace the default input functions with those using GNU
+# readline, which should not be included in the library.
 
 executable('maude',
+	'src/IO_Stuff/IO_Manager.cc',
+	include_directories: ioStuff_includes,
 	link_with: main,
-	dependencies: libmaude_dep,
+	dependencies: [libmaude_dep, readline],
+	cpp_args: '-DLIBRARY_BUILD=_LB_EXECUTABLE',
 	install: true,
 	install_rpath: rpath_value
 )
