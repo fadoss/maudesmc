@@ -17,7 +17,9 @@
 #include <sstream>
 
 // To retrieve the module path (dladdr, non-standard)
-#ifdef __APPLE__
+#if defined(_WIN32)
+#include <windows.h>
+#elif defined(__APPLE__)
 #include <dlfcn.h>
 #else
 #include <link.h>
@@ -274,11 +276,17 @@ MaudePINSModule::loadMaudeFile(const char* filename, bool readPrelude) {
 
 	createRootBuffer(fp, false);
 
-	// To obtain the path where the module is to find here the prelude
+	// Obtain the path where the Maude library is to locate the prelude
+	#ifdef _WIN32
+	char buffer[FILENAME_MAX];
+	GetModuleFileName(GetModuleHandle("libmaude.dll"), buffer, FILENAME_MAX);
+	string executable(buffer);
+	#else
 	Dl_info dlinfo;
-	dladdr((void*) &tokenizeString, &dlinfo);
-
+	dladdr((void*) &createRootBuffer, &dlinfo);
 	string executable(dlinfo.dli_fname);
+	#endif
+
 	directoryManager.initialize();
 	findExecutableDirectory(executableDirectory, executable);
 	if (readPrelude) {
@@ -360,7 +368,7 @@ MaudePINSModule::selectMetamodule(const char* moduleTerm) {
 	}
 
 	DagNode* dagMetamod = toDag(term);
-	RewritingContext* context = new RewritingContext(dagMetamod);
+	RewritingContext* context = new UserLevelRewritingContext(dagMetamod);
 	context->reduce();
 
 	// Turn the metamodule into a object-level module
@@ -1076,7 +1084,7 @@ pins_maude_model_init(model_t m, const char* maudef) {
 				ruleLabels.insert(strat->id());
 
 		for (int strat : ruleLabels) {
-			maudem.elabelTranslation[-(1+strat)] = index;
+			maudem.elabelTranslation[-(1 + strat)] = index;
 			pins_chunk_put(m, rule_type, chunk_str((string("opaque_") + Token::name(strat)).c_str()));
 			index++;
 		}
