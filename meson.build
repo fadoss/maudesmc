@@ -119,8 +119,7 @@ libraries = []
 
 # GNU multiprecision library (https://gmplib.org/)
 gmpxx = dependency('gmpxx',
-		static: 'gmp' in staticLibs,
-		required: false)
+		static: 'gmp' in staticLibs)
 
 # GNU readline (https://tiswww.case.edu/php/chet/readline/rltop.html)
 readline = dependency('readline',
@@ -1081,23 +1080,25 @@ libmaude = shared_library('maude',
 )
 
 libmaude_includes = include_directories(
+	'src/BuiltIn',
 	'src/Core',
-	'src/StrategyLanguage',
+	'src/FreeTheory',
+	'src/FullCompiler',
 	'src/Higher',
 	'src/Interface',
-	'src/Utility',
-	'src/FullCompiler',
+	'src/IO_Stuff',
 	'src/Meta',
 	'src/Mixfix',
-	'src/Variable',
-	'src/IO_Stuff',
-	'src/FreeTheory',
-	'src/BuiltIn',
-	'src/SMT',
 	'src/NA_Theory',
-	'src/Parser',
 	'src/ObjectSystem',
+	'src/Parser',
+	'src/SMT',
 	'src/S_Theory',
+	'src/StrategyLanguage',
+	'src/Temporal',
+	'src/Utility',
+	'src/Variable',
+	'ltsmod',
 )
 
 # Dependency for other Meson projects using this library
