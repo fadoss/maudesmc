@@ -48,6 +48,7 @@ libhigher_a_SOURCES = \
 	variantUnifierFilter.cc \
 	filteredVariantUnifierSearch.cc \
 	variantMatchingProblem.cc \
+	specialHubSymbol.cc \
 	strategyTransitionGraph.cc \
 	strategySequenceSearch.cc
 
@@ -91,5 +92,6 @@ noinst_HEADERS = \
 	variantUnifierFilter.hh \
 	filteredVariantUnifierSearch.hh \
 	variantMatchingProblem.hh \
+	specialHubSymbol.hh \
 	strategyTransitionGraph.hh \
 	strategySequenceSearch.hh
