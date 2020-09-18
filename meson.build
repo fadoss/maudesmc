@@ -501,6 +501,7 @@ higher_source = [
 	'src/Higher/filteredVariantUnifierSearch.cc',
 	'src/Higher/variantMatchingProblem.cc',
 	'src/Higher/strategyTransitionGraph.cc',
+	'src/Higher/specialHubSymbol.cc',
 ]
 
 higher = static_library('higher', higher_source, include_directories: higher_includes)

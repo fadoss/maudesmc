@@ -129,6 +129,8 @@ MixfixModule::newFancySymbol(Token prefixName,
       return new MetaLevelOpSymbol(name, nrArgs, strategy);
     case SymbolType::MODEL_CHECKER_SYMBOL:
       return new ModelCheckerSymbol(name);
+    case SymbolType::SPECIAL_HUB_SYMBOL:
+      return new SpecialHubSymbol(name, nrArgs);
     case SymbolType::SAT_SOLVER_SYMBOL:
       return new SatSolverSymbol(name);
     case SymbolType::SUCC_SYMBOL:
