@@ -1080,6 +1080,7 @@ libmaude = shared_library('maude',
 )
 
 libmaude_includes = include_directories(
+	'src/AU_Theory',
 	'src/BuiltIn',
 	'src/Core',
 	'src/FreeTheory',
