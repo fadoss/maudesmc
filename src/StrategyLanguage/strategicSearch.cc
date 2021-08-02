@@ -48,7 +48,8 @@ StrategicSearch::StrategicSearch(RewritingContext* initial, StrategyExpression* 
     strategy(strategy),
     initial(initial),
     exhausted(false),
-    solutionIndex(NONE)
+    solutionIndex(NONE),
+    skipSeenStates(true)
 {
   Assert(initial != nullptr, "null context");
   Assert(initial->root() != nullptr, "null root");
