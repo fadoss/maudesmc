@@ -50,12 +50,13 @@ public:
    //
    // searchState is the main pattern search state and searchPosition is the
    // position of the match in this state. In matching is with extension,
-   // extensionInfo is not null.
+   // extensionInfo is not null. otherSubstitution is to be used instead of the one from the search state (may be null).
    //
   ModelCheckerSubtermTask(
     StrategicSearch &searchObject,
     SubtermStrategy * strategy,
     shared_ptr<MatchSearchState> searchState,
+    Substitution* otherSubstitution,
     ExtensionInfo * extensionInfo,
     MatchSearchState::PositionIndex searchPosition,
     StrategyStackManager::StackId pending,

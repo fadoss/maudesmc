@@ -48,6 +48,7 @@ using Survival = StrategicExecution::Survival;
 BiasedSubtermTask::BiasedSubtermTask(StrategicSearch &searchObject,
 	SubtermStrategy* strategy,
 	shared_ptr<MatchSearchState> searchState,
+	Substitution* otherSubstitution,
 	ExtensionInfo* extensionInfo,
 	MatchSearchState::PositionIndex searchPosition,
 	StrategyStackManager::StackId pending,
@@ -56,6 +57,7 @@ BiasedSubtermTask::BiasedSubtermTask(StrategicSearch &searchObject,
 	StrategicProcess* insertionPoint
 )
   : ModelCheckerSubtermTask(searchObject, strategy, searchState,
+			    otherSubstitution,
 			    extensionInfo, searchPosition,
 			    pending, varBinds, sibling),
     currentSubterm(0)
