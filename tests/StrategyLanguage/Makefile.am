@@ -3,14 +3,16 @@ TESTS = \
 	modules \
 	srewrite \
 	parameterization \
-	searchUsing
+	searchUsing \
+	sample
 
 MAUDE_FILES = \
 	metalevel.maude \
 	modules.maude \
 	srewrite.maude \
 	parameterization.maude \
-	searchUsing.maude
+	searchUsing.maude \
+	sample.maude
 
 
 RESULT_FILES = \
@@ -18,6 +20,7 @@ RESULT_FILES = \
 	modules.expected \
 	srewrite.expected \
 	parameterization.expected \
-	searchUsing.expected
+	searchUsing.expected \
+	sample.expected
 
 EXTRA_DIST = $(TESTS) $(MAUDE_FILES) $(RESULT_FILES)
