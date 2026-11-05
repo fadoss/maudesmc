@@ -1,13 +1,13 @@
 Grammar:
-	nonterminals: 253
-	terminals: 968
-	productions: 2554
+	nonterminals: 258
+	terminals: 984
+	productions: 2604
 
 Term rewriting system:
-	kinds: 44
-	sorts: 151
-	user symbols: 467
-	total symbols: 544
+	kinds: 45
+	sorts: 153
+	user symbols: 474
+	total symbols: 551
 	polymorphic operators: 5
 	membership axioms: 0
 	equations: 251
@@ -15,15 +15,15 @@ Term rewriting system:
 	strategies: 0
 	strategy definitions: 0
 Grammar:
-	nonterminals: 253
-	terminals: 968
-	productions: 2554
+	nonterminals: 258
+	terminals: 984
+	productions: 2604
 
 Term rewriting system:
-	kinds: 44
-	sorts: 151
-	user symbols: 467
-	total symbols: 467
+	kinds: 45
+	sorts: 153
+	user symbols: 474
+	total symbols: 474
 	polymorphic operators: 5
 	membership axioms: 0
 	equations: 0

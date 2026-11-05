@@ -2,35 +2,35 @@
 reduce in META-LEVEL : upSorts('META-LEVEL, true) .
 rewrites: 1
 result NeSortSet: 'Assignment ; 'Attr ; 'AttrSet ; 'Bool ; 'Bound ;
-    'CallStrategy ; 'Char ; 'Condition ; 'Constant ; 'Context ; 'EmptyCommaList
-    ; 'EmptyQidSet ; 'EqCondition ; 'Equation ; 'EquationSet ; 'Expression ;
-    'FModule ; 'FTheory ; 'FindResult ; 'GTermList ; 'GroundTerm ;
-    'GroundTermList ; 'Header ; 'Hook ; 'HookList ; 'Import ; 'ImportList ;
-    'Kind ; 'KindSet ; 'MatchOrUnificationPair ; 'MatchPair ; 'MatchPair? ;
-    'MatchingProblem ; 'MembAx ; 'MembAxSet ; 'Module ; 'ModuleExpression ;
-    'NarrowingApplyResult ; 'NarrowingApplyResult? ; 'NarrowingSearchPathResult
-    ; 'NarrowingSearchPathResult? ; 'NarrowingSearchResult ;
-    'NarrowingSearchResult? ; 'NarrowingStep ; 'NarrowingTrace ; 'Nat ;
-    'NatList ; 'NeCTermList ; 'NeGroundTermList ; 'NeHookList ; 'NeKindSet ;
-    'NeNatList ; 'NeParameterDeclList ; 'NeParameterList ; 'NeQidList ;
-    'NeQidSet ; 'NeSortSet ; 'NeTermList ; 'NeTypeList ; 'NeTypeSet ;
-    'NeVariableSet ; 'NzNat ; 'OpDecl ; 'OpDeclSet ; 'OpMapping ; 'OpMappingSet
-    ; 'ParameterDecl ; 'ParameterDeclList ; 'ParameterList ; 'Parent ;
-    'PatternSubjectPair ; 'PrintOption ; 'PrintOptionSet ; 'Qid ; 'QidList ;
-    'QidSet ; 'Renaming ; 'RenamingSet ; 'Result4Tuple ; 'Result4Tuple? ;
-    'ResultPair ; 'ResultPair? ; 'ResultTriple ; 'ResultTriple? ; 'Rule ;
-    'RuleApplication ; 'RuleSet ; 'SModule ; 'STheory ; 'SmtResult ;
-    'SmtResult? ; 'Sort ; 'SortMapping ; 'SortMappingSet ; 'SortSet ;
-    'SrewriteOption ; 'StratDecl ; 'StratDeclSet ; 'StratDefSet ;
-    'StratDefinition ; 'StratMapping ; 'StratMappingSet ; 'StratModule ;
-    'StratTheory ; 'Strategy ; 'Strategy? ; 'StrategyList ; 'String ;
-    'SubsortDecl ; 'SubsortDeclSet ; 'Substitution ; 'Substitution? ; 'Term ;
-    'TermList ; 'TermQid ; 'Trace ; 'Trace? ; 'TraceStep ; 'Type ; 'Type? ;
-    'TypeList ; 'TypeListSet ; 'TypeSet ; 'UnificandPair ; 'UnificationPair ;
-    'UnificationPair? ; 'UnificationProblem ; 'UnificationTriple ;
-    'UnificationTriple? ; 'UsingPair ; 'UsingPairSet ; 'Variable ; 'VariableSet
-    ; 'Variant ; 'Variant? ; 'VariantOption ; 'VariantOptionSet ; 'View ;
-    'ViewExpression ; 'Zero
+    'CallStrategy ; 'Char ; 'ChoiceEntry ; 'ChoiceMap ; 'Condition ; 'Constant
+    ; 'Context ; 'EmptyCommaList ; 'EmptyQidSet ; 'EqCondition ; 'Equation ;
+    'EquationSet ; 'Expression ; 'FModule ; 'FTheory ; 'FindResult ; 'GTermList
+    ; 'GroundTerm ; 'GroundTermList ; 'Header ; 'Hook ; 'HookList ; 'Import ;
+    'ImportList ; 'Kind ; 'KindSet ; 'MatchOrUnificationPair ; 'MatchPair ;
+    'MatchPair? ; 'MatchingProblem ; 'MembAx ; 'MembAxSet ; 'Module ;
+    'ModuleExpression ; 'NarrowingApplyResult ; 'NarrowingApplyResult? ;
+    'NarrowingSearchPathResult ; 'NarrowingSearchPathResult? ;
+    'NarrowingSearchResult ; 'NarrowingSearchResult? ; 'NarrowingStep ;
+    'NarrowingTrace ; 'Nat ; 'NatList ; 'NeCTermList ; 'NeGroundTermList ;
+    'NeHookList ; 'NeKindSet ; 'NeNatList ; 'NeParameterDeclList ;
+    'NeParameterList ; 'NeQidList ; 'NeQidSet ; 'NeSortSet ; 'NeTermList ;
+    'NeTypeList ; 'NeTypeSet ; 'NeVariableSet ; 'NzNat ; 'OpDecl ; 'OpDeclSet ;
+    'OpMapping ; 'OpMappingSet ; 'ParameterDecl ; 'ParameterDeclList ;
+    'ParameterList ; 'Parent ; 'PatternSubjectPair ; 'PrintOption ;
+    'PrintOptionSet ; 'Qid ; 'QidList ; 'QidSet ; 'Renaming ; 'RenamingSet ;
+    'Result4Tuple ; 'Result4Tuple? ; 'ResultPair ; 'ResultPair? ; 'ResultTriple
+    ; 'ResultTriple? ; 'Rule ; 'RuleApplication ; 'RuleSet ; 'SModule ;
+    'STheory ; 'SmtResult ; 'SmtResult? ; 'Sort ; 'SortMapping ;
+    'SortMappingSet ; 'SortSet ; 'SrewriteOption ; 'StratDecl ; 'StratDeclSet ;
+    'StratDefSet ; 'StratDefinition ; 'StratMapping ; 'StratMappingSet ;
+    'StratModule ; 'StratTheory ; 'Strategy ; 'Strategy? ; 'StrategyList ;
+    'String ; 'SubsortDecl ; 'SubsortDeclSet ; 'Substitution ; 'Substitution? ;
+    'Term ; 'TermList ; 'TermQid ; 'Trace ; 'Trace? ; 'TraceStep ; 'Type ;
+    'Type? ; 'TypeList ; 'TypeListSet ; 'TypeSet ; 'UnificandPair ;
+    'UnificationPair ; 'UnificationPair? ; 'UnificationProblem ;
+    'UnificationTriple ; 'UnificationTriple? ; 'UsingPair ; 'UsingPairSet ;
+    'Variable ; 'VariableSet ; 'Variant ; 'Variant? ; 'VariantOption ;
+    'VariantOptionSet ; 'View ; 'ViewExpression ; 'Zero
 ==========================================
 reduce in META-LEVEL : upSorts('META-LEVEL, false) .
 rewrites: 1
@@ -53,6 +53,7 @@ result SubsortDeclSet: subsort 'Assignment < 'Substitution .
 subsort 'Attr < 'AttrSet .
 subsort 'CallStrategy < 'Strategy .
 subsort 'Char < 'String .
+subsort 'ChoiceEntry < 'ChoiceMap .
 subsort 'Constant < 'GroundTerm .
 subsort 'Constant < 'TermQid .
 subsort 'Context < 'NeCTermList .
@@ -289,6 +290,7 @@ op '_/\_ : 'UnificationProblem 'UnificationProblem -> 'UnificationProblem [
 op '_::_ : 'Sort 'ModuleExpression -> 'ParameterDecl [none] .
 op '_:=_ : 'Term 'Term -> 'EqCondition [ctor prec(71)] .
 op '_:_ : 'Term 'Sort -> 'EqCondition [ctor prec(71)] .
+op '_:_ : 'Term 'Strategy -> 'ChoiceEntry [ctor prec(21)] .
 op '_;_ : 'EmptyQidSet 'EmptyQidSet -> 'EmptyQidSet [assoc comm ctor id(
     'none.EmptyQidSet) prec(43)] .
 op '_;_ : 'KindSet 'KindSet -> 'KindSet [assoc comm ctor id('none.EmptyQidSet)
@@ -435,6 +437,7 @@ op '__ : 'TypeList 'TypeList -> 'TypeList [assoc ctor id('nil.TypeList) prec(
     25)] .
 op '__ : 'VariantOptionSet 'VariantOptionSet -> 'VariantOptionSet [assoc comm
     ctor id('none.VariantOptionSet)] .
+op '_`,_ : 'ChoiceMap 'ChoiceMap -> 'ChoiceMap [assoc comm ctor prec(61)] .
 op '_`,_ : 'EmptyCommaList 'EmptyCommaList -> 'EmptyCommaList [assoc ctor id(
     'empty.EmptyCommaList) prec(121) gather('e 'E)] .
 op '_`,_ : 'GTermList 'GTermList -> 'GTermList [assoc ctor id(
@@ -556,6 +559,8 @@ op '`{_`,_`} : 'Term 'Type -> 'ResultPair [ctor] .
 op 'all : nil -> 'RuleApplication [ctor] .
 op 'amatch_s.t._ : 'Term 'EqCondition -> 'Strategy [ctor prec(21)] .
 op 'amatchrew_s.t._by_ : 'Term 'EqCondition 'UsingPairSet -> 'Strategy [ctor] .
+op 'amatchrew_s.t._with`weight_by_ : 'Term 'EqCondition 'Term 'UsingPairSet ->
+    'Strategy [ctor] .
 op 'ambiguity : 'ResultPair 'ResultPair -> 'ResultPair? [ctor] .
 op 'ambiguity : 'Strategy 'Strategy -> 'Strategy? [ctor] .
 op 'anyType : nil -> 'Type? [ctor] .
@@ -578,6 +583,7 @@ op 'char : '`[FindResult`,NatList`,Bound`,Parent`] -> '`[String`] [special(
     id-hook('StringOpSymbol, 'char) 
     op-hook('stringSymbol, '<Strings>, nil, 'Char) 
     op-hook('succSymbol, 's_, 'Nat, 'NzNat))] .
+op 'choice : 'ChoiceMap -> 'Strategy [ctor] .
 op 'cmb_:_if_`[_`]. : 'Term 'Sort 'EqCondition 'AttrSet -> 'MembAx [ctor
     format('d 'd 'd 'd 'd 'd 's 'd 'd 's 'd)] .
 op 'comm : nil -> 'Attr [ctor] .
@@ -776,6 +782,8 @@ op 'lowerCase : 'String -> 'String [special(
     op-hook('stringSymbol, '<Strings>, nil, 'Char))] .
 op 'match_s.t._ : 'Term 'EqCondition -> 'Strategy [ctor prec(21)] .
 op 'matchrew_s.t._by_ : 'Term 'EqCondition 'UsingPairSet -> 'Strategy [ctor] .
+op 'matchrew_s.t._with`weight_by_ : 'Term 'EqCondition 'Term 'UsingPairSet ->
+    'Strategy [ctor] .
 op 'max : 'Nat 'Nat -> 'Nat [assoc comm special(
     id-hook('ACU_NumberOpSymbol, 'max) 
     op-hook('succSymbol, 's_, 'Nat, 'NzNat))] .
@@ -972,9 +980,20 @@ op 'metaReduce : '`[Module`] '`[ModuleExpression`,ParameterList`,GTermList`,QidS
     op-hook('notStratSymbol, 'not, 'Strategy, 'Strategy) 
     op-hook('testStratSymbol, 'test, 'Strategy, 'Strategy) 
     op-hook('tryStratSymbol, 'try, 'Strategy, 'Strategy) 
+    op-hook('choiceStratSymbol, 'choice, 'ChoiceMap, 'Strategy) 
+    op-hook('sampleStratSymbol, 'sample_:=_in_, 'Variable 'Term 'Strategy,
+    'Strategy) 
+    op-hook('matchrewWeightStratSymbol, 'matchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
+    op-hook('xmatchrewWeightStratSymbol, 'xmatchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
+    op-hook('amatchrewWeightStratSymbol, 'amatchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
     op-hook('usingStratSymbol, '_using_, 'Variable 'Strategy, 'UsingPair) 
     op-hook('usingListStratSymbol, '_`,_, 'UsingPairSet 'UsingPairSet,
     'UsingPairSet) 
+    op-hook('choiceEntrySymbol, '_:_, 'Term 'Strategy, 'ChoiceEntry) 
+    op-hook('choiceMapSymbol, '_`,_, 'ChoiceMap 'ChoiceMap, 'ChoiceMap) 
     op-hook('emptyStratListSymbol, 'empty, nil, 'StrategyList) 
     op-hook('stratListSymbol, '_`,_, 'StrategyList 'StrategyList,
     'StrategyList) 
@@ -1436,6 +1455,7 @@ op 'sameKind : '`[Module`] '`[ModuleExpression`,ParameterList`,GTermList`,QidSet
     id-hook('MetaLevelOpSymbol, 'metaSameKind) 
     op-hook('shareWith, 'metaReduce, 'Module 'ModuleExpression, 'ResultPair?))]
     .
+op 'sample_:=_in_ : 'Variable 'Term 'Strategy -> 'Strategy [ctor] .
 op 'sd : 'Nat 'Nat -> 'Nat [comm special(
     id-hook('CUI_NumberOpSymbol, 'sd) 
     op-hook('succSymbol, 's_, 'Nat, 'NzNat))] .
@@ -1568,6 +1588,8 @@ op 'with-parens : nil -> 'PrintOption [ctor] .
 op 'with-sorts : nil -> 'PrintOption [ctor] .
 op 'xmatch_s.t._ : 'Term 'EqCondition -> 'Strategy [ctor prec(21)] .
 op 'xmatchrew_s.t._by_ : 'Term 'EqCondition 'UsingPairSet -> 'Strategy [ctor] .
+op 'xmatchrew_s.t._with`weight_by_ : 'Term 'EqCondition 'Term 'UsingPairSet ->
+    'Strategy [ctor] .
 op '|_| : 'NeQidSet -> 'NzNat [none] .
 op '|_| : 'QidSet -> 'Nat [none] .
 ==========================================
@@ -1911,9 +1933,20 @@ op 'metaReduce : '`[Module`] '`[ModuleExpression`,ParameterList`,GTermList`,QidS
     op-hook('notStratSymbol, 'not, 'Strategy, 'Strategy) 
     op-hook('testStratSymbol, 'test, 'Strategy, 'Strategy) 
     op-hook('tryStratSymbol, 'try, 'Strategy, 'Strategy) 
+    op-hook('choiceStratSymbol, 'choice, 'ChoiceMap, 'Strategy) 
+    op-hook('sampleStratSymbol, 'sample_:=_in_, 'Variable 'Term 'Strategy,
+    'Strategy) 
+    op-hook('matchrewWeightStratSymbol, 'matchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
+    op-hook('xmatchrewWeightStratSymbol, 'xmatchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
+    op-hook('amatchrewWeightStratSymbol, 'amatchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
     op-hook('usingStratSymbol, '_using_, 'Variable 'Strategy, 'UsingPair) 
     op-hook('usingListStratSymbol, '_`,_, 'UsingPairSet 'UsingPairSet,
     'UsingPairSet) 
+    op-hook('choiceEntrySymbol, '_:_, 'Term 'Strategy, 'ChoiceEntry) 
+    op-hook('choiceMapSymbol, '_`,_, 'ChoiceMap 'ChoiceMap, 'ChoiceMap) 
     op-hook('emptyStratListSymbol, 'empty, nil, 'StrategyList) 
     op-hook('stratListSymbol, '_`,_, 'StrategyList 'StrategyList,
     'StrategyList) 
@@ -2370,14 +2403,14 @@ rewrites: 2
 result FModule: fmod 'META-LEVEL is
   nil
   sorts 'Assignment ; 'Attr ; 'AttrSet ; 'Bool ; 'Bound ; 'CallStrategy ; 'Char
-    ; 'Condition ; 'Constant ; 'Context ; 'EmptyCommaList ; 'EmptyQidSet ;
-    'EqCondition ; 'Equation ; 'EquationSet ; 'Expression ; 'FModule ; 'FTheory
-    ; 'FindResult ; 'GTermList ; 'GroundTerm ; 'GroundTermList ; 'Header ;
-    'Hook ; 'HookList ; 'Import ; 'ImportList ; 'Kind ; 'KindSet ;
-    'MatchOrUnificationPair ; 'MatchPair ; 'MatchPair? ; 'MatchingProblem ;
-    'MembAx ; 'MembAxSet ; 'Module ; 'ModuleExpression ; 'NarrowingApplyResult
-    ; 'NarrowingApplyResult? ; 'NarrowingSearchPathResult ;
-    'NarrowingSearchPathResult? ; 'NarrowingSearchResult ;
+    ; 'ChoiceEntry ; 'ChoiceMap ; 'Condition ; 'Constant ; 'Context ;
+    'EmptyCommaList ; 'EmptyQidSet ; 'EqCondition ; 'Equation ; 'EquationSet ;
+    'Expression ; 'FModule ; 'FTheory ; 'FindResult ; 'GTermList ; 'GroundTerm
+    ; 'GroundTermList ; 'Header ; 'Hook ; 'HookList ; 'Import ; 'ImportList ;
+    'Kind ; 'KindSet ; 'MatchOrUnificationPair ; 'MatchPair ; 'MatchPair? ;
+    'MatchingProblem ; 'MembAx ; 'MembAxSet ; 'Module ; 'ModuleExpression ;
+    'NarrowingApplyResult ; 'NarrowingApplyResult? ; 'NarrowingSearchPathResult
+    ; 'NarrowingSearchPathResult? ; 'NarrowingSearchResult ;
     'NarrowingSearchResult? ; 'NarrowingStep ; 'NarrowingTrace ; 'Nat ;
     'NatList ; 'NeCTermList ; 'NeGroundTermList ; 'NeHookList ; 'NeKindSet ;
     'NeNatList ; 'NeParameterDeclList ; 'NeParameterList ; 'NeQidList ;
@@ -2403,6 +2436,7 @@ result FModule: fmod 'META-LEVEL is
   subsort 'Attr < 'AttrSet .
   subsort 'CallStrategy < 'Strategy .
   subsort 'Char < 'String .
+  subsort 'ChoiceEntry < 'ChoiceMap .
   subsort 'Constant < 'GroundTerm .
   subsort 'Constant < 'TermQid .
   subsort 'Context < 'NeCTermList .
@@ -2575,6 +2609,7 @@ result FModule: fmod 'META-LEVEL is
   op '_::_ : 'Sort 'ModuleExpression -> 'ParameterDecl [none] .
   op '_:=_ : 'Term 'Term -> 'EqCondition [ctor prec(71)] .
   op '_:_ : 'Term 'Sort -> 'EqCondition [ctor prec(71)] .
+  op '_:_ : 'Term 'Strategy -> 'ChoiceEntry [ctor prec(21)] .
   op '_;_ : 'EmptyQidSet 'EmptyQidSet -> 'EmptyQidSet [assoc comm ctor id(
     'none.EmptyQidSet) prec(43)] .
   op '_;_ : 'KindSet 'KindSet -> 'KindSet [assoc comm ctor id(
@@ -2725,6 +2760,7 @@ result FModule: fmod 'META-LEVEL is
     25)] .
   op '__ : 'VariantOptionSet 'VariantOptionSet -> 'VariantOptionSet [assoc comm
     ctor id('none.VariantOptionSet)] .
+  op '_`,_ : 'ChoiceMap 'ChoiceMap -> 'ChoiceMap [assoc comm ctor prec(61)] .
   op '_`,_ : 'EmptyCommaList 'EmptyCommaList -> 'EmptyCommaList [assoc ctor id(
     'empty.EmptyCommaList) prec(121) gather('e 'E)] .
   op '_`,_ : 'GTermList 'GTermList -> 'GTermList [assoc ctor id(
@@ -2847,6 +2883,8 @@ result FModule: fmod 'META-LEVEL is
   op 'amatch_s.t._ : 'Term 'EqCondition -> 'Strategy [ctor prec(21)] .
   op 'amatchrew_s.t._by_ : 'Term 'EqCondition 'UsingPairSet -> 'Strategy [ctor]
     .
+  op 'amatchrew_s.t._with`weight_by_ : 'Term 'EqCondition 'Term 'UsingPairSet
+    -> 'Strategy [ctor] .
   op 'ambiguity : 'ResultPair 'ResultPair -> 'ResultPair? [ctor] .
   op 'ambiguity : 'Strategy 'Strategy -> 'Strategy? [ctor] .
   op 'anyType : nil -> 'Type? [ctor] .
@@ -2869,6 +2907,7 @@ result FModule: fmod 'META-LEVEL is
     id-hook('StringOpSymbol, 'char) 
     op-hook('stringSymbol, '<Strings>, nil, 'Char) 
     op-hook('succSymbol, 's_, 'Nat, 'NzNat))] .
+  op 'choice : 'ChoiceMap -> 'Strategy [ctor] .
   op 'cmb_:_if_`[_`]. : 'Term 'Sort 'EqCondition 'AttrSet -> 'MembAx [ctor
     format('d 'd 'd 'd 'd 'd 's 'd 'd 's 'd)] .
   op 'comm : nil -> 'Attr [ctor] .
@@ -3069,6 +3108,8 @@ result FModule: fmod 'META-LEVEL is
   op 'match_s.t._ : 'Term 'EqCondition -> 'Strategy [ctor prec(21)] .
   op 'matchrew_s.t._by_ : 'Term 'EqCondition 'UsingPairSet -> 'Strategy [ctor]
     .
+  op 'matchrew_s.t._with`weight_by_ : 'Term 'EqCondition 'Term 'UsingPairSet ->
+    'Strategy [ctor] .
   op 'max : 'Nat 'Nat -> 'Nat [assoc comm special(
     id-hook('ACU_NumberOpSymbol, 'max) 
     op-hook('succSymbol, 's_, 'Nat, 'NzNat))] .
@@ -3266,9 +3307,20 @@ result FModule: fmod 'META-LEVEL is
     op-hook('notStratSymbol, 'not, 'Strategy, 'Strategy) 
     op-hook('testStratSymbol, 'test, 'Strategy, 'Strategy) 
     op-hook('tryStratSymbol, 'try, 'Strategy, 'Strategy) 
+    op-hook('choiceStratSymbol, 'choice, 'ChoiceMap, 'Strategy) 
+    op-hook('sampleStratSymbol, 'sample_:=_in_, 'Variable 'Term 'Strategy,
+    'Strategy) 
+    op-hook('matchrewWeightStratSymbol, 'matchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
+    op-hook('xmatchrewWeightStratSymbol, 'xmatchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
+    op-hook('amatchrewWeightStratSymbol, 'amatchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
     op-hook('usingStratSymbol, '_using_, 'Variable 'Strategy, 'UsingPair) 
     op-hook('usingListStratSymbol, '_`,_, 'UsingPairSet 'UsingPairSet,
     'UsingPairSet) 
+    op-hook('choiceEntrySymbol, '_:_, 'Term 'Strategy, 'ChoiceEntry) 
+    op-hook('choiceMapSymbol, '_`,_, 'ChoiceMap 'ChoiceMap, 'ChoiceMap) 
     op-hook('emptyStratListSymbol, 'empty, nil, 'StrategyList) 
     op-hook('stratListSymbol, '_`,_, 'StrategyList 'StrategyList,
     'StrategyList) 
@@ -3729,6 +3781,7 @@ result FModule: fmod 'META-LEVEL is
     id-hook('MetaLevelOpSymbol, 'metaSameKind) 
     op-hook('shareWith, 'metaReduce, 'Module 'ModuleExpression, 'ResultPair?))]
     .
+  op 'sample_:=_in_ : 'Variable 'Term 'Strategy -> 'Strategy [ctor] .
   op 'sd : 'Nat 'Nat -> 'Nat [comm special(
     id-hook('CUI_NumberOpSymbol, 'sd) 
     op-hook('succSymbol, 's_, 'Nat, 'NzNat))] .
@@ -3862,6 +3915,8 @@ result FModule: fmod 'META-LEVEL is
   op 'xmatch_s.t._ : 'Term 'EqCondition -> 'Strategy [ctor prec(21)] .
   op 'xmatchrew_s.t._by_ : 'Term 'EqCondition 'UsingPairSet -> 'Strategy [ctor]
     .
+  op 'xmatchrew_s.t._with`weight_by_ : 'Term 'EqCondition 'Term 'UsingPairSet
+    -> 'Strategy [ctor] .
   op '|_| : 'NeQidSet -> 'NzNat [none] .
   op '|_| : 'QidSet -> 'Nat [none] .
   none
@@ -4715,9 +4770,20 @@ result FModule: fmod 'META-LEVEL is
     op-hook('notStratSymbol, 'not, 'Strategy, 'Strategy) 
     op-hook('testStratSymbol, 'test, 'Strategy, 'Strategy) 
     op-hook('tryStratSymbol, 'try, 'Strategy, 'Strategy) 
+    op-hook('choiceStratSymbol, 'choice, 'ChoiceMap, 'Strategy) 
+    op-hook('sampleStratSymbol, 'sample_:=_in_, 'Variable 'Term 'Strategy,
+    'Strategy) 
+    op-hook('matchrewWeightStratSymbol, 'matchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
+    op-hook('xmatchrewWeightStratSymbol, 'xmatchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
+    op-hook('amatchrewWeightStratSymbol, 'amatchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
     op-hook('usingStratSymbol, '_using_, 'Variable 'Strategy, 'UsingPair) 
     op-hook('usingListStratSymbol, '_`,_, 'UsingPairSet 'UsingPairSet,
     'UsingPairSet) 
+    op-hook('choiceEntrySymbol, '_:_, 'Term 'Strategy, 'ChoiceEntry) 
+    op-hook('choiceMapSymbol, '_`,_, 'ChoiceMap 'ChoiceMap, 'ChoiceMap) 
     op-hook('emptyStratListSymbol, 'empty, nil, 'StrategyList) 
     op-hook('stratListSymbol, '_`,_, 'StrategyList 'StrategyList,
     'StrategyList) 
@@ -5675,14 +5741,14 @@ rewrites: 2
 result FModule: fmod 'META-LEVEL is
   nil
   sorts 'Assignment ; 'Attr ; 'AttrSet ; 'Bool ; 'Bound ; 'CallStrategy ; 'Char
-    ; 'Condition ; 'Constant ; 'Context ; 'EmptyCommaList ; 'EmptyQidSet ;
-    'EqCondition ; 'Equation ; 'EquationSet ; 'Expression ; 'FModule ; 'FTheory
-    ; 'FindResult ; 'GTermList ; 'GroundTerm ; 'GroundTermList ; 'Header ;
-    'Hook ; 'HookList ; 'Import ; 'ImportList ; 'Kind ; 'KindSet ;
-    'MatchOrUnificationPair ; 'MatchPair ; 'MatchPair? ; 'MatchingProblem ;
-    'MembAx ; 'MembAxSet ; 'Module ; 'ModuleExpression ; 'NarrowingApplyResult
-    ; 'NarrowingApplyResult? ; 'NarrowingSearchPathResult ;
-    'NarrowingSearchPathResult? ; 'NarrowingSearchResult ;
+    ; 'ChoiceEntry ; 'ChoiceMap ; 'Condition ; 'Constant ; 'Context ;
+    'EmptyCommaList ; 'EmptyQidSet ; 'EqCondition ; 'Equation ; 'EquationSet ;
+    'Expression ; 'FModule ; 'FTheory ; 'FindResult ; 'GTermList ; 'GroundTerm
+    ; 'GroundTermList ; 'Header ; 'Hook ; 'HookList ; 'Import ; 'ImportList ;
+    'Kind ; 'KindSet ; 'MatchOrUnificationPair ; 'MatchPair ; 'MatchPair? ;
+    'MatchingProblem ; 'MembAx ; 'MembAxSet ; 'Module ; 'ModuleExpression ;
+    'NarrowingApplyResult ; 'NarrowingApplyResult? ; 'NarrowingSearchPathResult
+    ; 'NarrowingSearchPathResult? ; 'NarrowingSearchResult ;
     'NarrowingSearchResult? ; 'NarrowingStep ; 'NarrowingTrace ; 'Nat ;
     'NatList ; 'NeCTermList ; 'NeGroundTermList ; 'NeHookList ; 'NeKindSet ;
     'NeNatList ; 'NeParameterDeclList ; 'NeParameterList ; 'NeQidList ;
@@ -5708,6 +5774,7 @@ result FModule: fmod 'META-LEVEL is
   subsort 'Attr < 'AttrSet .
   subsort 'CallStrategy < 'Strategy .
   subsort 'Char < 'String .
+  subsort 'ChoiceEntry < 'ChoiceMap .
   subsort 'Constant < 'GroundTerm .
   subsort 'Constant < 'TermQid .
   subsort 'Context < 'NeCTermList .
@@ -5880,6 +5947,7 @@ result FModule: fmod 'META-LEVEL is
   op '_::_ : 'Sort 'ModuleExpression -> 'ParameterDecl [none] .
   op '_:=_ : 'Term 'Term -> 'EqCondition [ctor prec(71)] .
   op '_:_ : 'Term 'Sort -> 'EqCondition [ctor prec(71)] .
+  op '_:_ : 'Term 'Strategy -> 'ChoiceEntry [ctor prec(21)] .
   op '_;_ : 'EmptyQidSet 'EmptyQidSet -> 'EmptyQidSet [assoc comm ctor id(
     'none.EmptyQidSet) prec(43)] .
   op '_;_ : 'KindSet 'KindSet -> 'KindSet [assoc comm ctor id(
@@ -6030,6 +6098,7 @@ result FModule: fmod 'META-LEVEL is
     25)] .
   op '__ : 'VariantOptionSet 'VariantOptionSet -> 'VariantOptionSet [assoc comm
     ctor id('none.VariantOptionSet)] .
+  op '_`,_ : 'ChoiceMap 'ChoiceMap -> 'ChoiceMap [assoc comm ctor prec(61)] .
   op '_`,_ : 'EmptyCommaList 'EmptyCommaList -> 'EmptyCommaList [assoc ctor id(
     'empty.EmptyCommaList) prec(121) gather('e 'E)] .
   op '_`,_ : 'GTermList 'GTermList -> 'GTermList [assoc ctor id(
@@ -6152,6 +6221,8 @@ result FModule: fmod 'META-LEVEL is
   op 'amatch_s.t._ : 'Term 'EqCondition -> 'Strategy [ctor prec(21)] .
   op 'amatchrew_s.t._by_ : 'Term 'EqCondition 'UsingPairSet -> 'Strategy [ctor]
     .
+  op 'amatchrew_s.t._with`weight_by_ : 'Term 'EqCondition 'Term 'UsingPairSet
+    -> 'Strategy [ctor] .
   op 'ambiguity : 'ResultPair 'ResultPair -> 'ResultPair? [ctor] .
   op 'ambiguity : 'Strategy 'Strategy -> 'Strategy? [ctor] .
   op 'anyType : nil -> 'Type? [ctor] .
@@ -6174,6 +6245,7 @@ result FModule: fmod 'META-LEVEL is
     id-hook('StringOpSymbol, 'char) 
     op-hook('stringSymbol, '<Strings>, nil, 'Char) 
     op-hook('succSymbol, 's_, 'Nat, 'NzNat))] .
+  op 'choice : 'ChoiceMap -> 'Strategy [ctor] .
   op 'cmb_:_if_`[_`]. : 'Term 'Sort 'EqCondition 'AttrSet -> 'MembAx [ctor
     format('d 'd 'd 'd 'd 'd 's 'd 'd 's 'd)] .
   op 'comm : nil -> 'Attr [ctor] .
@@ -6374,6 +6446,8 @@ result FModule: fmod 'META-LEVEL is
   op 'match_s.t._ : 'Term 'EqCondition -> 'Strategy [ctor prec(21)] .
   op 'matchrew_s.t._by_ : 'Term 'EqCondition 'UsingPairSet -> 'Strategy [ctor]
     .
+  op 'matchrew_s.t._with`weight_by_ : 'Term 'EqCondition 'Term 'UsingPairSet ->
+    'Strategy [ctor] .
   op 'max : 'Nat 'Nat -> 'Nat [assoc comm special(
     id-hook('ACU_NumberOpSymbol, 'max) 
     op-hook('succSymbol, 's_, 'Nat, 'NzNat))] .
@@ -6571,9 +6645,20 @@ result FModule: fmod 'META-LEVEL is
     op-hook('notStratSymbol, 'not, 'Strategy, 'Strategy) 
     op-hook('testStratSymbol, 'test, 'Strategy, 'Strategy) 
     op-hook('tryStratSymbol, 'try, 'Strategy, 'Strategy) 
+    op-hook('choiceStratSymbol, 'choice, 'ChoiceMap, 'Strategy) 
+    op-hook('sampleStratSymbol, 'sample_:=_in_, 'Variable 'Term 'Strategy,
+    'Strategy) 
+    op-hook('matchrewWeightStratSymbol, 'matchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
+    op-hook('xmatchrewWeightStratSymbol, 'xmatchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
+    op-hook('amatchrewWeightStratSymbol, 'amatchrew_s.t._with`weight_by_, 'Term
+    'EqCondition 'Term 'UsingPairSet, 'Strategy) 
     op-hook('usingStratSymbol, '_using_, 'Variable 'Strategy, 'UsingPair) 
     op-hook('usingListStratSymbol, '_`,_, 'UsingPairSet 'UsingPairSet,
     'UsingPairSet) 
+    op-hook('choiceEntrySymbol, '_:_, 'Term 'Strategy, 'ChoiceEntry) 
+    op-hook('choiceMapSymbol, '_`,_, 'ChoiceMap 'ChoiceMap, 'ChoiceMap) 
     op-hook('emptyStratListSymbol, 'empty, nil, 'StrategyList) 
     op-hook('stratListSymbol, '_`,_, 'StrategyList 'StrategyList,
     'StrategyList) 
@@ -7034,6 +7119,7 @@ result FModule: fmod 'META-LEVEL is
     id-hook('MetaLevelOpSymbol, 'metaSameKind) 
     op-hook('shareWith, 'metaReduce, 'Module 'ModuleExpression, 'ResultPair?))]
     .
+  op 'sample_:=_in_ : 'Variable 'Term 'Strategy -> 'Strategy [ctor] .
   op 'sd : 'Nat 'Nat -> 'Nat [comm special(
     id-hook('CUI_NumberOpSymbol, 'sd) 
     op-hook('succSymbol, 's_, 'Nat, 'NzNat))] .
@@ -7167,6 +7253,8 @@ result FModule: fmod 'META-LEVEL is
   op 'xmatch_s.t._ : 'Term 'EqCondition -> 'Strategy [ctor prec(21)] .
   op 'xmatchrew_s.t._by_ : 'Term 'EqCondition 'UsingPairSet -> 'Strategy [ctor]
     .
+  op 'xmatchrew_s.t._with`weight_by_ : 'Term 'EqCondition 'Term 'UsingPairSet
+    -> 'Strategy [ctor] .
   op '|_| : 'NeQidSet -> 'NzNat [none] .
   op '|_| : 'QidSet -> 'Nat [none] .
   none
@@ -7859,15 +7947,15 @@ rewrites: 7
 result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     'nil.ImportList, '_;_[''Assignment.Sort, ''Attr.Sort, ''AttrSet.Sort,
     ''Bool.Sort, ''Bound.Sort, ''CallStrategy.Sort, ''Char.Sort,
-    ''Condition.Sort, ''Constant.Sort, ''Context.Sort, ''EmptyCommaList.Sort,
-    ''EmptyQidSet.Sort, ''EqCondition.Sort, ''Equation.Sort,
-    ''EquationSet.Sort, ''Expression.Sort, ''FModule.Sort, ''FTheory.Sort,
-    ''FindResult.Sort, ''GTermList.Sort, ''GroundTerm.Sort,
-    ''GroundTermList.Sort, ''Header.Sort, ''Hook.Sort, ''HookList.Sort,
-    ''Import.Sort, ''ImportList.Sort, ''Kind.Sort, ''KindSet.Sort,
-    ''MatchOrUnificationPair.Sort, ''MatchPair.Sort, ''MatchPair?.Sort,
-    ''MatchingProblem.Sort, ''MembAx.Sort, ''MembAxSet.Sort, ''Module.Sort,
-    ''ModuleExpression.Sort, ''NarrowingApplyResult.Sort,
+    ''ChoiceEntry.Sort, ''ChoiceMap.Sort, ''Condition.Sort, ''Constant.Sort,
+    ''Context.Sort, ''EmptyCommaList.Sort, ''EmptyQidSet.Sort,
+    ''EqCondition.Sort, ''Equation.Sort, ''EquationSet.Sort, ''Expression.Sort,
+    ''FModule.Sort, ''FTheory.Sort, ''FindResult.Sort, ''GTermList.Sort,
+    ''GroundTerm.Sort, ''GroundTermList.Sort, ''Header.Sort, ''Hook.Sort,
+    ''HookList.Sort, ''Import.Sort, ''ImportList.Sort, ''Kind.Sort,
+    ''KindSet.Sort, ''MatchOrUnificationPair.Sort, ''MatchPair.Sort,
+    ''MatchPair?.Sort, ''MatchingProblem.Sort, ''MembAx.Sort, ''MembAxSet.Sort,
+    ''Module.Sort, ''ModuleExpression.Sort, ''NarrowingApplyResult.Sort,
     ''NarrowingApplyResult?.Sort, ''NarrowingSearchPathResult.Sort,
     ''NarrowingSearchPathResult?.Sort, ''NarrowingSearchResult.Sort,
     ''NarrowingSearchResult?.Sort, ''NarrowingStep.Sort, ''NarrowingTrace.Sort,
@@ -7901,19 +7989,19 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''View.Sort, ''ViewExpression.Sort, ''Zero.Sort], '__['subsort_<_.[
     ''Assignment.Sort, ''Substitution.Sort], 'subsort_<_.[''Attr.Sort,
     ''AttrSet.Sort], 'subsort_<_.[''CallStrategy.Sort, ''Strategy.Sort],
-    'subsort_<_.[''Char.Sort, ''String.Sort], 'subsort_<_.[''Constant.Sort,
-    ''GroundTerm.Sort], 'subsort_<_.[''Constant.Sort, ''TermQid.Sort],
-    'subsort_<_.[''Context.Sort, ''NeCTermList.Sort], 'subsort_<_.[
-    ''EmptyCommaList.Sort, ''GroundTermList.Sort], 'subsort_<_.[
-    ''EmptyCommaList.Sort, ''ParameterList.Sort], 'subsort_<_.[
-    ''EmptyQidSet.Sort, ''KindSet.Sort], 'subsort_<_.[''EmptyQidSet.Sort,
-    ''SortSet.Sort], 'subsort_<_.[''EmptyQidSet.Sort, ''VariableSet.Sort],
-    'subsort_<_.[''EqCondition.Sort, ''Condition.Sort], 'subsort_<_.[
-    ''Equation.Sort, ''EquationSet.Sort], 'subsort_<_.[''Expression.Sort,
-    ''ModuleExpression.Sort], 'subsort_<_.[''Expression.Sort,
-    ''ViewExpression.Sort], 'subsort_<_.[''FModule.Sort, ''SModule.Sort],
-    'subsort_<_.[''FTheory.Sort, ''STheory.Sort], 'subsort_<_.[
-    ''GroundTerm.Sort, ''NeGroundTermList.Sort], 'subsort_<_.[
+    'subsort_<_.[''Char.Sort, ''String.Sort], 'subsort_<_.[''ChoiceEntry.Sort,
+    ''ChoiceMap.Sort], 'subsort_<_.[''Constant.Sort, ''GroundTerm.Sort],
+    'subsort_<_.[''Constant.Sort, ''TermQid.Sort], 'subsort_<_.[''Context.Sort,
+    ''NeCTermList.Sort], 'subsort_<_.[''EmptyCommaList.Sort,
+    ''GroundTermList.Sort], 'subsort_<_.[''EmptyCommaList.Sort,
+    ''ParameterList.Sort], 'subsort_<_.[''EmptyQidSet.Sort, ''KindSet.Sort],
+    'subsort_<_.[''EmptyQidSet.Sort, ''SortSet.Sort], 'subsort_<_.[
+    ''EmptyQidSet.Sort, ''VariableSet.Sort], 'subsort_<_.[''EqCondition.Sort,
+    ''Condition.Sort], 'subsort_<_.[''Equation.Sort, ''EquationSet.Sort],
+    'subsort_<_.[''Expression.Sort, ''ModuleExpression.Sort], 'subsort_<_.[
+    ''Expression.Sort, ''ViewExpression.Sort], 'subsort_<_.[''FModule.Sort,
+    ''SModule.Sort], 'subsort_<_.[''FTheory.Sort, ''STheory.Sort],
+    'subsort_<_.[''GroundTerm.Sort, ''NeGroundTermList.Sort], 'subsort_<_.[
     ''GroundTerm.Sort, ''Term.Sort], 'subsort_<_.[''GroundTermList.Sort,
     ''TermList.Sort], 'subsort_<_.[''Hook.Sort, ''NeHookList.Sort],
     'subsort_<_.[''Import.Sort, ''ImportList.Sort], 'subsort_<_.[''Kind.Sort,
@@ -8063,6 +8151,8 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''EqCondition.Sort, '__['ctor.Attr, 'prec['s_^71['0.Zero]]]],
     'op_:_->_`[_`].[''_:_.Variable, '__[''Term.Sort, ''Sort.Sort],
     ''EqCondition.Sort, '__['ctor.Attr, 'prec['s_^71['0.Zero]]]],
+    'op_:_->_`[_`].[''_:_.Variable, '__[''Term.Sort, ''Strategy.Sort],
+    ''ChoiceEntry.Sort, '__['ctor.Attr, 'prec['s_^21['0.Zero]]]],
     'op_:_->_`[_`].[''_;_.Sort, '__[''EmptyQidSet.Sort, ''EmptyQidSet.Sort],
     ''EmptyQidSet.Sort, '__['assoc.Attr, 'comm.Attr, 'ctor.Attr, 'id[
     ''none.EmptyQidSet.Constant], 'prec['s_^43['0.Zero]]]], 'op_:_->_`[_`].[
@@ -8255,7 +8345,9 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     '0.Zero]]]], 'op_:_->_`[_`].[''__.Sort, '__[''VariantOptionSet.Sort,
     ''VariantOptionSet.Sort], ''VariantOptionSet.Sort, '__['assoc.Attr,
     'comm.Attr, 'ctor.Attr, 'id[''none.VariantOptionSet.Constant]]],
-    'op_:_->_`[_`].[''_`,_.Qid, '__[''EmptyCommaList.Sort,
+    'op_:_->_`[_`].[''_`,_.Qid, '__[''ChoiceMap.Sort, ''ChoiceMap.Sort],
+    ''ChoiceMap.Sort, '__['assoc.Attr, 'comm.Attr, 'ctor.Attr, 'prec['s_^61[
+    '0.Zero]]]], 'op_:_->_`[_`].[''_`,_.Qid, '__[''EmptyCommaList.Sort,
     ''EmptyCommaList.Sort], ''EmptyCommaList.Sort, '__['assoc.Attr, 'ctor.Attr,
     'gather['__[''e.Sort, ''E.Sort]], 'id[''empty.EmptyCommaList.Constant],
     'prec['s_^121['0.Zero]]]], 'op_:_->_`[_`].[''_`,_.Qid, '__[
@@ -8438,93 +8530,96 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''Strategy.Sort, '__['ctor.Attr, 'prec['s_^21['0.Zero]]]], 'op_:_->_`[_`].[
     ''amatchrew_s.t._by_.Constant, '__[''Term.Sort, ''EqCondition.Sort,
     ''UsingPairSet.Sort], ''Strategy.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''ambiguity.Sort, '__[''ResultPair.Sort, ''ResultPair.Sort],
-    ''ResultPair?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''ambiguity.Sort, '__[
-    ''Strategy.Sort, ''Strategy.Sort], ''Strategy?.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''anyType.Sort, 'nil.TypeList, ''Type?.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''append.Sort, '__[''NatList.Sort, ''NatList.Sort],
-    ''NatList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[
-    ''NatList.Sort, ''NeNatList.Sort], ''NeNatList.Sort, 'none.AttrSet],
-    'op_:_->_`[_`].[''append.Sort, '__[''NeNatList.Sort, ''NatList.Sort],
-    ''NeNatList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[
-    ''NeQidList.Sort, ''QidList.Sort], ''NeQidList.Sort, 'none.AttrSet],
-    'op_:_->_`[_`].[''append.Sort, '__[''QidList.Sort, ''NeQidList.Sort],
-    ''NeQidList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[
-    ''QidList.Sort, ''QidList.Sort], ''QidList.Sort, 'none.AttrSet],
-    'op_:_->_`[_`].[''applySubstitution.Sort, '__[''Module.Sort, ''Term.Sort,
-    ''Substitution.Sort], ''Term.Sort, 'none.AttrSet], 'op_:_->_`[_`].[
-    ''ascii.Sort, ''Char.Sort, ''Nat.Sort, 'special['__['id-hook[
-    ''StringOpSymbol.Sort, ''ascii.Sort], 'op-hook[''stringSymbol.Sort,
-    ''<Strings>.Sort, 'nil.TypeList, ''Char.Sort], 'op-hook[''succSymbol.Sort,
-    ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]], 'op_:_->_`[_`].[''assoc.Sort,
-    'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''breadthFirst.Sort, 'nil.TypeList, ''SrewriteOption.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''ceq_=_if_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort,
-    ''EqCondition.Sort, ''AttrSet.Sort], ''Equation.Sort, '__['ctor.Attr,
-    'format['__[''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort,
-    ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[
-    ''char.Sort, ''`[FindResult`,NatList`,Bound`,Parent`].Kind,
+    ''amatchrew_s.t._with`weight_by_.Constant, '__[''Term.Sort,
+    ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort], ''Strategy.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''ambiguity.Sort, '__[''ResultPair.Sort,
+    ''ResultPair.Sort], ''ResultPair?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''ambiguity.Sort, '__[''Strategy.Sort, ''Strategy.Sort], ''Strategy?.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''anyType.Sort, 'nil.TypeList, ''Type?.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''append.Sort, '__[''NatList.Sort,
+    ''NatList.Sort], ''NatList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[
+    ''append.Sort, '__[''NatList.Sort, ''NeNatList.Sort], ''NeNatList.Sort,
+    'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[''NeNatList.Sort,
+    ''NatList.Sort], ''NeNatList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[
+    ''append.Sort, '__[''NeQidList.Sort, ''QidList.Sort], ''NeQidList.Sort,
+    'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[''QidList.Sort,
+    ''NeQidList.Sort], ''NeQidList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[
+    ''append.Sort, '__[''QidList.Sort, ''QidList.Sort], ''QidList.Sort,
+    'none.AttrSet], 'op_:_->_`[_`].[''applySubstitution.Sort, '__[
+    ''Module.Sort, ''Term.Sort, ''Substitution.Sort], ''Term.Sort,
+    'none.AttrSet], 'op_:_->_`[_`].[''ascii.Sort, ''Char.Sort, ''Nat.Sort,
+    'special['__['id-hook[''StringOpSymbol.Sort, ''ascii.Sort], 'op-hook[
+    ''stringSymbol.Sort, ''<Strings>.Sort, 'nil.TypeList, ''Char.Sort],
+    'op-hook[''succSymbol.Sort, ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]],
+    'op_:_->_`[_`].[''assoc.Sort, 'nil.TypeList, ''Attr.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''breadthFirst.Sort, 'nil.TypeList, ''SrewriteOption.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''ceq_=_if_`[_`]..Qid, '__[''Term.Sort,
+    ''Term.Sort, ''EqCondition.Sort, ''AttrSet.Sort], ''Equation.Sort, '__[
+    'ctor.Attr, 'format['__[''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort,
+    ''d.Sort, ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]],
+    'op_:_->_`[_`].[''char.Sort, ''`[FindResult`,NatList`,Bound`,Parent`].Kind,
     ''`[String`].Kind, 'special['__['id-hook[''StringOpSymbol.Sort,
     ''char.Sort], 'op-hook[''stringSymbol.Sort, ''<Strings>.Sort,
     'nil.TypeList, ''Char.Sort], 'op-hook[''succSymbol.Sort, ''s_.Sort,
-    ''Nat.Sort, ''NzNat.Sort]]]], 'op_:_->_`[_`].[''cmb_:_if_`[_`]..Qid, '__[
-    ''Term.Sort, ''Sort.Sort, ''EqCondition.Sort, ''AttrSet.Sort],
-    ''MembAx.Sort, '__['ctor.Attr, 'format['__[''d.Sort, ''d.Sort, ''d.Sort,
-    ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort,
-    ''d.Sort]]]], 'op_:_->_`[_`].[''comm.Sort, 'nil.TypeList, ''Attr.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''completeName.Sort, '__[''`[Module`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind], ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, 'special['__['id-hook[
-    ''MetaLevelOpSymbol.Sort, ''metaCompleteName.Sort], 'op-hook[
-    ''shareWith.Sort, ''metaReduce.Sort, '__[''Module.Sort,
-    ''ModuleExpression.Sort], ''ResultPair?.Sort]]]], 'op_:_->_`[_`].[
-    ''config.Sort, 'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''crl_=>_if_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort, ''Condition.Sort,
-    ''AttrSet.Sort], ''Rule.Sort, '__['ctor.Attr, 'format['__[''d.Sort,
+    ''Nat.Sort, ''NzNat.Sort]]]], 'op_:_->_`[_`].[''choice.Sort,
+    ''ChoiceMap.Sort, ''Strategy.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''cmb_:_if_`[_`]..Qid, '__[''Term.Sort, ''Sort.Sort, ''EqCondition.Sort,
+    ''AttrSet.Sort], ''MembAx.Sort, '__['ctor.Attr, 'format['__[''d.Sort,
     ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort,
-    ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[''csd_:=_if_`[_`]..Qid,
-    '__[''CallStrategy.Sort, ''Strategy.Sort, ''EqCondition.Sort,
-    ''AttrSet.Sort], ''StratDefinition.Sort, '__['ctor.Attr, 'format['__[
-    ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort,
-    ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[''ctor.Sort,
-    'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''delay.Sort,
-    'nil.TypeList, ''VariantOption.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''delete.Sort, '__[''Qid.Sort, ''QidSet.Sort], ''QidSet.Sort,
-    'none.AttrSet], 'op_:_->_`[_`].[''depthFirst.Sort, 'nil.TypeList,
-    ''SrewriteOption.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''downTerm.Sort, '__[
-    ''Term.Sort, ''Universal.Sort], ''Universal.Sort, '__['poly['__['s_^2[
-    '0.Zero], '0.Zero]], 'special['__['id-hook[''MetaLevelOpSymbol.Sort,
-    ''metaDownTerm.Sort], 'op-hook[''shareWith.Sort, ''metaReduce.Sort, '__[
-    ''Module.Sort, ''ModuleExpression.Sort], ''ResultPair?.Sort]]]]],
-    'op_:_->_`[_`].[''empty.Sort, 'nil.TypeList, ''EmptyCommaList.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''empty.Sort, 'nil.TypeList,
-    ''GroundTermList.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''empty.Sort,
-    'nil.TypeList, ''StrategyList.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''eq_=_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort, ''AttrSet.Sort],
-    ''Equation.Sort, '__['ctor.Attr, 'format['__[''d.Sort, ''d.Sort, ''d.Sort,
+    ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[''comm.Sort,
+    'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''completeName.Sort, '__[''`[Module`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind], ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, 'special['__['id-hook[''MetaLevelOpSymbol.Sort,
+    ''metaCompleteName.Sort], 'op-hook[''shareWith.Sort, ''metaReduce.Sort,
+    '__[''Module.Sort, ''ModuleExpression.Sort], ''ResultPair?.Sort]]]],
+    'op_:_->_`[_`].[''config.Sort, 'nil.TypeList, ''Attr.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''crl_=>_if_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort,
+    ''Condition.Sort, ''AttrSet.Sort], ''Rule.Sort, '__['ctor.Attr, 'format[
+    '__[''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort,
+    ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[
+    ''csd_:=_if_`[_`]..Qid, '__[''CallStrategy.Sort, ''Strategy.Sort,
+    ''EqCondition.Sort, ''AttrSet.Sort], ''StratDefinition.Sort, '__[
+    'ctor.Attr, 'format['__[''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort,
     ''d.Sort, ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]],
-    'op_:_->_`[_`].[''extending_..Qid, ''ModuleExpression.Sort, ''Import.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''extension.Sort, 'nil.TypeList, ''Attr.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''fail.Sort, 'nil.TypeList, ''Strategy.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList,
-    ''NarrowingApplyResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort,
-    'nil.TypeList, ''NarrowingSearchPathResult?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''ctor.Sort, 'nil.TypeList, ''Attr.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''delay.Sort, 'nil.TypeList, ''VariantOption.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''delete.Sort, '__[''Qid.Sort, ''QidSet.Sort],
+    ''QidSet.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''depthFirst.Sort,
+    'nil.TypeList, ''SrewriteOption.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''downTerm.Sort, '__[''Term.Sort, ''Universal.Sort], ''Universal.Sort, '__[
+    'poly['__['s_^2['0.Zero], '0.Zero]], 'special['__['id-hook[
+    ''MetaLevelOpSymbol.Sort, ''metaDownTerm.Sort], 'op-hook[''shareWith.Sort,
+    ''metaReduce.Sort, '__[''Module.Sort, ''ModuleExpression.Sort],
+    ''ResultPair?.Sort]]]]], 'op_:_->_`[_`].[''empty.Sort, 'nil.TypeList,
+    ''EmptyCommaList.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''empty.Sort,
+    'nil.TypeList, ''GroundTermList.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''empty.Sort, 'nil.TypeList, ''StrategyList.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''eq_=_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort,
+    ''AttrSet.Sort], ''Equation.Sort, '__['ctor.Attr, 'format['__[''d.Sort,
+    ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort,
+    ''d.Sort]]]], 'op_:_->_`[_`].[''extending_..Qid, ''ModuleExpression.Sort,
+    ''Import.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''extension.Sort,
+    'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''fail.Sort,
+    'nil.TypeList, ''Strategy.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''failure.Sort, 'nil.TypeList, ''NarrowingApplyResult?.Sort, 'ctor.Attr],
     'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList,
-    ''NarrowingSearchResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort,
-    'nil.TypeList, ''Result4Tuple?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''failure.Sort, 'nil.TypeList, ''ResultPair?.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList, ''ResultTriple?.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList,
-    ''SmtResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort,
-    'nil.TypeList, ''Trace?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''failureIncomplete.Sort, 'nil.TypeList, ''NarrowingApplyResult?.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''failureIncomplete.Sort, 'nil.TypeList,
     ''NarrowingSearchPathResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''failureIncomplete.Sort, 'nil.TypeList, ''NarrowingSearchResult?.Sort,
+    ''failure.Sort, 'nil.TypeList, ''NarrowingSearchResult?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList, ''Result4Tuple?.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList,
+    ''ResultPair?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort,
+    'nil.TypeList, ''ResultTriple?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''failure.Sort, 'nil.TypeList, ''SmtResult?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList, ''Trace?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''failureIncomplete.Sort, 'nil.TypeList,
+    ''NarrowingApplyResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''failureIncomplete.Sort, 'nil.TypeList, ''NarrowingSearchPathResult?.Sort,
     'ctor.Attr], 'op_:_->_`[_`].[''failureIncomplete.Sort, 'nil.TypeList,
-    ''ResultTriple?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''false.Sort,
-    'nil.TypeList, ''Bool.Sort, '__['ctor.Attr, 'special['id-hook[
-    ''SystemFalse.Sort, 'nil.TypeList]]]], 'op_:_->_`[_`].[''filter.Sort,
-    'nil.TypeList, ''VariantOption.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''find.Sort, '__[''String.Sort, ''String.Sort, ''Nat.Sort],
+    ''NarrowingSearchResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''failureIncomplete.Sort, 'nil.TypeList, ''ResultTriple?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''false.Sort, 'nil.TypeList, ''Bool.Sort, '__['ctor.Attr,
+    'special['id-hook[''SystemFalse.Sort, 'nil.TypeList]]]], 'op_:_->_`[_`].[
+    ''filter.Sort, 'nil.TypeList, ''VariantOption.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''find.Sort, '__[''String.Sort, ''String.Sort, ''Nat.Sort],
     ''FindResult.Sort, 'special['__['id-hook[''StringOpSymbol.Sort,
     ''find.Sort], 'op-hook[''stringSymbol.Sort, ''<Strings>.Sort,
     'nil.TypeList, ''Char.Sort], 'op-hook[''succSymbol.Sort, ''s_.Sort,
@@ -8718,12 +8813,14 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''EqCondition.Sort], ''Strategy.Sort, '__['ctor.Attr, 'prec['s_^21[
     '0.Zero]]]], 'op_:_->_`[_`].[''matchrew_s.t._by_.Constant, '__[''Term.Sort,
     ''EqCondition.Sort, ''UsingPairSet.Sort], ''Strategy.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''max.Sort, '__[''Nat.Sort, ''Nat.Sort], ''Nat.Sort, '__[
-    'assoc.Attr, 'comm.Attr, 'special['__['id-hook[''ACU_NumberOpSymbol.Sort,
-    ''max.Sort], 'op-hook[''succSymbol.Sort, ''s_.Sort, ''Nat.Sort,
-    ''NzNat.Sort]]]]], 'op_:_->_`[_`].[''max.Sort, '__[''NzNat.Sort,
-    ''Nat.Sort], ''NzNat.Sort, '__['assoc.Attr, 'comm.Attr, 'special['__[
-    'id-hook[''ACU_NumberOpSymbol.Sort, ''max.Sort], 'op-hook[
+    'op_:_->_`[_`].[''matchrew_s.t._with`weight_by_.Constant, '__[''Term.Sort,
+    ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort], ''Strategy.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''max.Sort, '__[''Nat.Sort, ''Nat.Sort],
+    ''Nat.Sort, '__['assoc.Attr, 'comm.Attr, 'special['__['id-hook[
+    ''ACU_NumberOpSymbol.Sort, ''max.Sort], 'op-hook[''succSymbol.Sort,
+    ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]]], 'op_:_->_`[_`].[''max.Sort, '__[
+    ''NzNat.Sort, ''Nat.Sort], ''NzNat.Sort, '__['assoc.Attr, 'comm.Attr,
+    'special['__['id-hook[''ACU_NumberOpSymbol.Sort, ''max.Sort], 'op-hook[
     ''succSymbol.Sort, ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]]],
     'op_:_->_`[_`].[''maximalAritySet.Sort, '__[''`[Module`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind], ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, 'special[
     '__['id-hook[''MetaLevelOpSymbol.Sort, ''metaMaximalAritySet.Sort],
@@ -8931,15 +9028,30 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''Strategy.Sort, ''Strategy.Sort], 'op-hook[''testStratSymbol.Sort,
     ''test.Sort, ''Strategy.Sort, ''Strategy.Sort], 'op-hook[
     ''tryStratSymbol.Sort, ''try.Sort, ''Strategy.Sort, ''Strategy.Sort],
+    'op-hook[''choiceStratSymbol.Sort, ''choice.Sort, ''ChoiceMap.Sort,
+    ''Strategy.Sort], 'op-hook[''sampleStratSymbol.Sort,
+    ''sample_:=_in_.Variable, '__[''Variable.Sort, ''Term.Sort,
+    ''Strategy.Sort], ''Strategy.Sort], 'op-hook[
+    ''matchrewWeightStratSymbol.Sort, ''matchrew_s.t._with`weight_by_.Constant,
+    '__[''Term.Sort, ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort],
+    ''Strategy.Sort], 'op-hook[''xmatchrewWeightStratSymbol.Sort,
+    ''xmatchrew_s.t._with`weight_by_.Constant, '__[''Term.Sort,
+    ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort], ''Strategy.Sort],
+    'op-hook[''amatchrewWeightStratSymbol.Sort,
+    ''amatchrew_s.t._with`weight_by_.Constant, '__[''Term.Sort,
+    ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort], ''Strategy.Sort],
     'op-hook[''usingStratSymbol.Sort, ''_using_.Sort, '__[''Variable.Sort,
     ''Strategy.Sort], ''UsingPair.Sort], 'op-hook[''usingListStratSymbol.Sort,
     ''_`,_.Qid, '__[''UsingPairSet.Sort, ''UsingPairSet.Sort],
-    ''UsingPairSet.Sort], 'op-hook[''emptyStratListSymbol.Sort, ''empty.Sort,
-    'nil.TypeList, ''StrategyList.Sort], 'op-hook[''stratListSymbol.Sort,
-    ''_`,_.Qid, '__[''StrategyList.Sort, ''StrategyList.Sort],
-    ''StrategyList.Sort], 'op-hook[''headerSymbol.Sort, ''_`{_`}.Sort, '__[
-    ''Qid.Sort, ''ParameterDeclList.Sort], ''Header.Sort], 'op-hook[
-    ''parameterDeclSymbol.Sort, ''_::_.Variable, '__[''Sort.Sort,
+    ''UsingPairSet.Sort], 'op-hook[''choiceEntrySymbol.Sort, ''_:_.Variable,
+    '__[''Term.Sort, ''Strategy.Sort], ''ChoiceEntry.Sort], 'op-hook[
+    ''choiceMapSymbol.Sort, ''_`,_.Qid, '__[''ChoiceMap.Sort,
+    ''ChoiceMap.Sort], ''ChoiceMap.Sort], 'op-hook[''emptyStratListSymbol.Sort,
+    ''empty.Sort, 'nil.TypeList, ''StrategyList.Sort], 'op-hook[
+    ''stratListSymbol.Sort, ''_`,_.Qid, '__[''StrategyList.Sort,
+    ''StrategyList.Sort], ''StrategyList.Sort], 'op-hook[''headerSymbol.Sort,
+    ''_`{_`}.Sort, '__[''Qid.Sort, ''ParameterDeclList.Sort], ''Header.Sort],
+    'op-hook[''parameterDeclSymbol.Sort, ''_::_.Variable, '__[''Sort.Sort,
     ''ModuleExpression.Sort], ''ParameterDecl.Sort], 'op-hook[
     ''parameterDeclListSymbol.Sort, ''_`,_.Qid, '__[''ParameterDeclList.Sort,
     ''ParameterDeclList.Sort], ''ParameterDeclList.Sort], 'op-hook[
@@ -9478,8 +9590,10 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     'op_:_->_`[_`].[''sameKind.Sort, '__[''`[Module`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind], ''`[Bool`].Kind, 'special['__['id-hook[
     ''MetaLevelOpSymbol.Sort, ''metaSameKind.Sort], 'op-hook[''shareWith.Sort,
     ''metaReduce.Sort, '__[''Module.Sort, ''ModuleExpression.Sort],
-    ''ResultPair?.Sort]]]], 'op_:_->_`[_`].[''sd.Sort, '__[''Nat.Sort,
-    ''Nat.Sort], ''Nat.Sort, '__['comm.Attr, 'special['__['id-hook[
+    ''ResultPair?.Sort]]]], 'op_:_->_`[_`].[''sample_:=_in_.Variable, '__[
+    ''Variable.Sort, ''Term.Sort, ''Strategy.Sort], ''Strategy.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''sd.Sort, '__[''Nat.Sort, ''Nat.Sort],
+    ''Nat.Sort, '__['comm.Attr, 'special['__['id-hook[
     ''CUI_NumberOpSymbol.Sort, ''sd.Sort], 'op-hook[''succSymbol.Sort,
     ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]]], 'op_:_->_`[_`].[
     ''sd_:=_`[_`]..Qid, '__[''CallStrategy.Sort, ''Strategy.Sort,
@@ -9638,9 +9752,11 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''EqCondition.Sort], ''Strategy.Sort, '__['ctor.Attr, 'prec['s_^21[
     '0.Zero]]]], 'op_:_->_`[_`].[''xmatchrew_s.t._by_.Constant, '__[
     ''Term.Sort, ''EqCondition.Sort, ''UsingPairSet.Sort], ''Strategy.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''|_|.Sort, ''NeQidSet.Sort, ''NzNat.Sort,
-    'none.AttrSet], 'op_:_->_`[_`].[''|_|.Sort, ''QidSet.Sort, ''Nat.Sort,
-    'none.AttrSet]], 'none.MembAxSet, '__['eq_=_`[_`].['_`[_`][
+    'ctor.Attr], 'op_:_->_`[_`].[''xmatchrew_s.t._with`weight_by_.Constant,
+    '__[''Term.Sort, ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort],
+    ''Strategy.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''|_|.Sort, ''NeQidSet.Sort,
+    ''NzNat.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''|_|.Sort, ''QidSet.Sort,
+    ''Nat.Sort, 'none.AttrSet]], 'none.MembAxSet, '__['eq_=_`[_`].['_`[_`][
     ''$applySubstitution.Sort, '_`,_[''Q:Qid.Variable,
     ''S:Substitution.Variable]], ''Q:Qid.Variable, 'owise.Attr], 'eq_=_`[_`].[
     '_`[_`][''$applySubstitution.Sort, '_`,_[''V:Variable.Variable, '_`[_`][
@@ -10563,15 +10679,15 @@ rewrites: 3
 result GroundTerm: 'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     'nil.ImportList, '_;_[''Assignment.Sort, ''Attr.Sort, ''AttrSet.Sort,
     ''Bool.Sort, ''Bound.Sort, ''CallStrategy.Sort, ''Char.Sort,
-    ''Condition.Sort, ''Constant.Sort, ''Context.Sort, ''EmptyCommaList.Sort,
-    ''EmptyQidSet.Sort, ''EqCondition.Sort, ''Equation.Sort,
-    ''EquationSet.Sort, ''Expression.Sort, ''FModule.Sort, ''FTheory.Sort,
-    ''FindResult.Sort, ''GTermList.Sort, ''GroundTerm.Sort,
-    ''GroundTermList.Sort, ''Header.Sort, ''Hook.Sort, ''HookList.Sort,
-    ''Import.Sort, ''ImportList.Sort, ''Kind.Sort, ''KindSet.Sort,
-    ''MatchOrUnificationPair.Sort, ''MatchPair.Sort, ''MatchPair?.Sort,
-    ''MatchingProblem.Sort, ''MembAx.Sort, ''MembAxSet.Sort, ''Module.Sort,
-    ''ModuleExpression.Sort, ''NarrowingApplyResult.Sort,
+    ''ChoiceEntry.Sort, ''ChoiceMap.Sort, ''Condition.Sort, ''Constant.Sort,
+    ''Context.Sort, ''EmptyCommaList.Sort, ''EmptyQidSet.Sort,
+    ''EqCondition.Sort, ''Equation.Sort, ''EquationSet.Sort, ''Expression.Sort,
+    ''FModule.Sort, ''FTheory.Sort, ''FindResult.Sort, ''GTermList.Sort,
+    ''GroundTerm.Sort, ''GroundTermList.Sort, ''Header.Sort, ''Hook.Sort,
+    ''HookList.Sort, ''Import.Sort, ''ImportList.Sort, ''Kind.Sort,
+    ''KindSet.Sort, ''MatchOrUnificationPair.Sort, ''MatchPair.Sort,
+    ''MatchPair?.Sort, ''MatchingProblem.Sort, ''MembAx.Sort, ''MembAxSet.Sort,
+    ''Module.Sort, ''ModuleExpression.Sort, ''NarrowingApplyResult.Sort,
     ''NarrowingApplyResult?.Sort, ''NarrowingSearchPathResult.Sort,
     ''NarrowingSearchPathResult?.Sort, ''NarrowingSearchResult.Sort,
     ''NarrowingSearchResult?.Sort, ''NarrowingStep.Sort, ''NarrowingTrace.Sort,
@@ -10605,19 +10721,19 @@ result GroundTerm: 'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''View.Sort, ''ViewExpression.Sort, ''Zero.Sort], '__['subsort_<_.[
     ''Assignment.Sort, ''Substitution.Sort], 'subsort_<_.[''Attr.Sort,
     ''AttrSet.Sort], 'subsort_<_.[''CallStrategy.Sort, ''Strategy.Sort],
-    'subsort_<_.[''Char.Sort, ''String.Sort], 'subsort_<_.[''Constant.Sort,
-    ''GroundTerm.Sort], 'subsort_<_.[''Constant.Sort, ''TermQid.Sort],
-    'subsort_<_.[''Context.Sort, ''NeCTermList.Sort], 'subsort_<_.[
-    ''EmptyCommaList.Sort, ''GroundTermList.Sort], 'subsort_<_.[
-    ''EmptyCommaList.Sort, ''ParameterList.Sort], 'subsort_<_.[
-    ''EmptyQidSet.Sort, ''KindSet.Sort], 'subsort_<_.[''EmptyQidSet.Sort,
-    ''SortSet.Sort], 'subsort_<_.[''EmptyQidSet.Sort, ''VariableSet.Sort],
-    'subsort_<_.[''EqCondition.Sort, ''Condition.Sort], 'subsort_<_.[
-    ''Equation.Sort, ''EquationSet.Sort], 'subsort_<_.[''Expression.Sort,
-    ''ModuleExpression.Sort], 'subsort_<_.[''Expression.Sort,
-    ''ViewExpression.Sort], 'subsort_<_.[''FModule.Sort, ''SModule.Sort],
-    'subsort_<_.[''FTheory.Sort, ''STheory.Sort], 'subsort_<_.[
-    ''GroundTerm.Sort, ''NeGroundTermList.Sort], 'subsort_<_.[
+    'subsort_<_.[''Char.Sort, ''String.Sort], 'subsort_<_.[''ChoiceEntry.Sort,
+    ''ChoiceMap.Sort], 'subsort_<_.[''Constant.Sort, ''GroundTerm.Sort],
+    'subsort_<_.[''Constant.Sort, ''TermQid.Sort], 'subsort_<_.[''Context.Sort,
+    ''NeCTermList.Sort], 'subsort_<_.[''EmptyCommaList.Sort,
+    ''GroundTermList.Sort], 'subsort_<_.[''EmptyCommaList.Sort,
+    ''ParameterList.Sort], 'subsort_<_.[''EmptyQidSet.Sort, ''KindSet.Sort],
+    'subsort_<_.[''EmptyQidSet.Sort, ''SortSet.Sort], 'subsort_<_.[
+    ''EmptyQidSet.Sort, ''VariableSet.Sort], 'subsort_<_.[''EqCondition.Sort,
+    ''Condition.Sort], 'subsort_<_.[''Equation.Sort, ''EquationSet.Sort],
+    'subsort_<_.[''Expression.Sort, ''ModuleExpression.Sort], 'subsort_<_.[
+    ''Expression.Sort, ''ViewExpression.Sort], 'subsort_<_.[''FModule.Sort,
+    ''SModule.Sort], 'subsort_<_.[''FTheory.Sort, ''STheory.Sort],
+    'subsort_<_.[''GroundTerm.Sort, ''NeGroundTermList.Sort], 'subsort_<_.[
     ''GroundTerm.Sort, ''Term.Sort], 'subsort_<_.[''GroundTermList.Sort,
     ''TermList.Sort], 'subsort_<_.[''Hook.Sort, ''NeHookList.Sort],
     'subsort_<_.[''Import.Sort, ''ImportList.Sort], 'subsort_<_.[''Kind.Sort,
@@ -10767,6 +10883,8 @@ result GroundTerm: 'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''EqCondition.Sort, '__['ctor.Attr, 'prec['s_^71['0.Zero]]]],
     'op_:_->_`[_`].[''_:_.Variable, '__[''Term.Sort, ''Sort.Sort],
     ''EqCondition.Sort, '__['ctor.Attr, 'prec['s_^71['0.Zero]]]],
+    'op_:_->_`[_`].[''_:_.Variable, '__[''Term.Sort, ''Strategy.Sort],
+    ''ChoiceEntry.Sort, '__['ctor.Attr, 'prec['s_^21['0.Zero]]]],
     'op_:_->_`[_`].[''_;_.Sort, '__[''EmptyQidSet.Sort, ''EmptyQidSet.Sort],
     ''EmptyQidSet.Sort, '__['assoc.Attr, 'comm.Attr, 'ctor.Attr, 'id[
     ''none.EmptyQidSet.Constant], 'prec['s_^43['0.Zero]]]], 'op_:_->_`[_`].[
@@ -10959,7 +11077,9 @@ result GroundTerm: 'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     '0.Zero]]]], 'op_:_->_`[_`].[''__.Sort, '__[''VariantOptionSet.Sort,
     ''VariantOptionSet.Sort], ''VariantOptionSet.Sort, '__['assoc.Attr,
     'comm.Attr, 'ctor.Attr, 'id[''none.VariantOptionSet.Constant]]],
-    'op_:_->_`[_`].[''_`,_.Qid, '__[''EmptyCommaList.Sort,
+    'op_:_->_`[_`].[''_`,_.Qid, '__[''ChoiceMap.Sort, ''ChoiceMap.Sort],
+    ''ChoiceMap.Sort, '__['assoc.Attr, 'comm.Attr, 'ctor.Attr, 'prec['s_^61[
+    '0.Zero]]]], 'op_:_->_`[_`].[''_`,_.Qid, '__[''EmptyCommaList.Sort,
     ''EmptyCommaList.Sort], ''EmptyCommaList.Sort, '__['assoc.Attr, 'ctor.Attr,
     'id[''empty.EmptyCommaList.Constant], 'prec['s_^121['0.Zero]], 'gather['__[
     ''e.Sort, ''E.Sort]]]], 'op_:_->_`[_`].[''_`,_.Qid, '__[''GTermList.Sort,
@@ -11139,93 +11259,96 @@ result GroundTerm: 'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''Strategy.Sort, '__['ctor.Attr, 'prec['s_^21['0.Zero]]]], 'op_:_->_`[_`].[
     ''amatchrew_s.t._by_.Constant, '__[''Term.Sort, ''EqCondition.Sort,
     ''UsingPairSet.Sort], ''Strategy.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''ambiguity.Sort, '__[''ResultPair.Sort, ''ResultPair.Sort],
-    ''ResultPair?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''ambiguity.Sort, '__[
-    ''Strategy.Sort, ''Strategy.Sort], ''Strategy?.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''anyType.Sort, 'nil.TypeList, ''Type?.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''append.Sort, '__[''NatList.Sort, ''NatList.Sort],
-    ''NatList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[
-    ''NatList.Sort, ''NeNatList.Sort], ''NeNatList.Sort, 'none.AttrSet],
-    'op_:_->_`[_`].[''append.Sort, '__[''NeNatList.Sort, ''NatList.Sort],
-    ''NeNatList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[
-    ''NeQidList.Sort, ''QidList.Sort], ''NeQidList.Sort, 'none.AttrSet],
-    'op_:_->_`[_`].[''append.Sort, '__[''QidList.Sort, ''NeQidList.Sort],
-    ''NeQidList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[
-    ''QidList.Sort, ''QidList.Sort], ''QidList.Sort, 'none.AttrSet],
-    'op_:_->_`[_`].[''applySubstitution.Sort, '__[''Module.Sort, ''Term.Sort,
-    ''Substitution.Sort], ''Term.Sort, 'none.AttrSet], 'op_:_->_`[_`].[
-    ''ascii.Sort, ''Char.Sort, ''Nat.Sort, 'special['__['id-hook[
-    ''StringOpSymbol.Sort, ''ascii.Sort], 'op-hook[''stringSymbol.Sort,
-    ''<Strings>.Sort, 'nil.TypeList, ''Char.Sort], 'op-hook[''succSymbol.Sort,
-    ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]], 'op_:_->_`[_`].[''assoc.Sort,
-    'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''breadthFirst.Sort, 'nil.TypeList, ''SrewriteOption.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''ceq_=_if_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort,
-    ''EqCondition.Sort, ''AttrSet.Sort], ''Equation.Sort, '__['ctor.Attr,
-    'format['__[''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort,
-    ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[
-    ''char.Sort, ''`[FindResult`,NatList`,Bound`,Parent`].Kind,
+    ''amatchrew_s.t._with`weight_by_.Constant, '__[''Term.Sort,
+    ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort], ''Strategy.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''ambiguity.Sort, '__[''ResultPair.Sort,
+    ''ResultPair.Sort], ''ResultPair?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''ambiguity.Sort, '__[''Strategy.Sort, ''Strategy.Sort], ''Strategy?.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''anyType.Sort, 'nil.TypeList, ''Type?.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''append.Sort, '__[''NatList.Sort,
+    ''NatList.Sort], ''NatList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[
+    ''append.Sort, '__[''NatList.Sort, ''NeNatList.Sort], ''NeNatList.Sort,
+    'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[''NeNatList.Sort,
+    ''NatList.Sort], ''NeNatList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[
+    ''append.Sort, '__[''NeQidList.Sort, ''QidList.Sort], ''NeQidList.Sort,
+    'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[''QidList.Sort,
+    ''NeQidList.Sort], ''NeQidList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[
+    ''append.Sort, '__[''QidList.Sort, ''QidList.Sort], ''QidList.Sort,
+    'none.AttrSet], 'op_:_->_`[_`].[''applySubstitution.Sort, '__[
+    ''Module.Sort, ''Term.Sort, ''Substitution.Sort], ''Term.Sort,
+    'none.AttrSet], 'op_:_->_`[_`].[''ascii.Sort, ''Char.Sort, ''Nat.Sort,
+    'special['__['id-hook[''StringOpSymbol.Sort, ''ascii.Sort], 'op-hook[
+    ''stringSymbol.Sort, ''<Strings>.Sort, 'nil.TypeList, ''Char.Sort],
+    'op-hook[''succSymbol.Sort, ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]],
+    'op_:_->_`[_`].[''assoc.Sort, 'nil.TypeList, ''Attr.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''breadthFirst.Sort, 'nil.TypeList, ''SrewriteOption.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''ceq_=_if_`[_`]..Qid, '__[''Term.Sort,
+    ''Term.Sort, ''EqCondition.Sort, ''AttrSet.Sort], ''Equation.Sort, '__[
+    'ctor.Attr, 'format['__[''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort,
+    ''d.Sort, ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]],
+    'op_:_->_`[_`].[''char.Sort, ''`[FindResult`,NatList`,Bound`,Parent`].Kind,
     ''`[String`].Kind, 'special['__['id-hook[''StringOpSymbol.Sort,
     ''char.Sort], 'op-hook[''stringSymbol.Sort, ''<Strings>.Sort,
     'nil.TypeList, ''Char.Sort], 'op-hook[''succSymbol.Sort, ''s_.Sort,
-    ''Nat.Sort, ''NzNat.Sort]]]], 'op_:_->_`[_`].[''cmb_:_if_`[_`]..Qid, '__[
-    ''Term.Sort, ''Sort.Sort, ''EqCondition.Sort, ''AttrSet.Sort],
-    ''MembAx.Sort, '__['ctor.Attr, 'format['__[''d.Sort, ''d.Sort, ''d.Sort,
-    ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort,
-    ''d.Sort]]]], 'op_:_->_`[_`].[''comm.Sort, 'nil.TypeList, ''Attr.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''completeName.Sort, '__[''`[Module`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind], ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, 'special['__['id-hook[
-    ''MetaLevelOpSymbol.Sort, ''metaCompleteName.Sort], 'op-hook[
-    ''shareWith.Sort, ''metaReduce.Sort, '__[''Module.Sort,
-    ''ModuleExpression.Sort], ''ResultPair?.Sort]]]], 'op_:_->_`[_`].[
-    ''config.Sort, 'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''crl_=>_if_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort, ''Condition.Sort,
-    ''AttrSet.Sort], ''Rule.Sort, '__['ctor.Attr, 'format['__[''d.Sort,
+    ''Nat.Sort, ''NzNat.Sort]]]], 'op_:_->_`[_`].[''choice.Sort,
+    ''ChoiceMap.Sort, ''Strategy.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''cmb_:_if_`[_`]..Qid, '__[''Term.Sort, ''Sort.Sort, ''EqCondition.Sort,
+    ''AttrSet.Sort], ''MembAx.Sort, '__['ctor.Attr, 'format['__[''d.Sort,
     ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort,
-    ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[''csd_:=_if_`[_`]..Qid,
-    '__[''CallStrategy.Sort, ''Strategy.Sort, ''EqCondition.Sort,
-    ''AttrSet.Sort], ''StratDefinition.Sort, '__['ctor.Attr, 'format['__[
-    ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort,
-    ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[''ctor.Sort,
-    'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''delay.Sort,
-    'nil.TypeList, ''VariantOption.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''delete.Sort, '__[''Qid.Sort, ''QidSet.Sort], ''QidSet.Sort,
-    'none.AttrSet], 'op_:_->_`[_`].[''depthFirst.Sort, 'nil.TypeList,
-    ''SrewriteOption.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''downTerm.Sort, '__[
-    ''Term.Sort, ''Universal.Sort], ''Universal.Sort, '__['poly['__['s_^2[
-    '0.Zero], '0.Zero]], 'special['__['id-hook[''MetaLevelOpSymbol.Sort,
-    ''metaDownTerm.Sort], 'op-hook[''shareWith.Sort, ''metaReduce.Sort, '__[
-    ''Module.Sort, ''ModuleExpression.Sort], ''ResultPair?.Sort]]]]],
-    'op_:_->_`[_`].[''empty.Sort, 'nil.TypeList, ''EmptyCommaList.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''empty.Sort, 'nil.TypeList,
-    ''GroundTermList.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''empty.Sort,
-    'nil.TypeList, ''StrategyList.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''eq_=_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort, ''AttrSet.Sort],
-    ''Equation.Sort, '__['ctor.Attr, 'format['__[''d.Sort, ''d.Sort, ''d.Sort,
+    ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[''comm.Sort,
+    'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''completeName.Sort, '__[''`[Module`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind], ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, 'special['__['id-hook[''MetaLevelOpSymbol.Sort,
+    ''metaCompleteName.Sort], 'op-hook[''shareWith.Sort, ''metaReduce.Sort,
+    '__[''Module.Sort, ''ModuleExpression.Sort], ''ResultPair?.Sort]]]],
+    'op_:_->_`[_`].[''config.Sort, 'nil.TypeList, ''Attr.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''crl_=>_if_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort,
+    ''Condition.Sort, ''AttrSet.Sort], ''Rule.Sort, '__['ctor.Attr, 'format[
+    '__[''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort,
+    ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[
+    ''csd_:=_if_`[_`]..Qid, '__[''CallStrategy.Sort, ''Strategy.Sort,
+    ''EqCondition.Sort, ''AttrSet.Sort], ''StratDefinition.Sort, '__[
+    'ctor.Attr, 'format['__[''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort,
     ''d.Sort, ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]],
-    'op_:_->_`[_`].[''extending_..Qid, ''ModuleExpression.Sort, ''Import.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''extension.Sort, 'nil.TypeList, ''Attr.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''fail.Sort, 'nil.TypeList, ''Strategy.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList,
-    ''NarrowingApplyResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort,
-    'nil.TypeList, ''NarrowingSearchPathResult?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''ctor.Sort, 'nil.TypeList, ''Attr.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''delay.Sort, 'nil.TypeList, ''VariantOption.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''delete.Sort, '__[''Qid.Sort, ''QidSet.Sort],
+    ''QidSet.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''depthFirst.Sort,
+    'nil.TypeList, ''SrewriteOption.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''downTerm.Sort, '__[''Term.Sort, ''Universal.Sort], ''Universal.Sort, '__[
+    'poly['__['s_^2['0.Zero], '0.Zero]], 'special['__['id-hook[
+    ''MetaLevelOpSymbol.Sort, ''metaDownTerm.Sort], 'op-hook[''shareWith.Sort,
+    ''metaReduce.Sort, '__[''Module.Sort, ''ModuleExpression.Sort],
+    ''ResultPair?.Sort]]]]], 'op_:_->_`[_`].[''empty.Sort, 'nil.TypeList,
+    ''EmptyCommaList.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''empty.Sort,
+    'nil.TypeList, ''GroundTermList.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''empty.Sort, 'nil.TypeList, ''StrategyList.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''eq_=_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort,
+    ''AttrSet.Sort], ''Equation.Sort, '__['ctor.Attr, 'format['__[''d.Sort,
+    ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort,
+    ''d.Sort]]]], 'op_:_->_`[_`].[''extending_..Qid, ''ModuleExpression.Sort,
+    ''Import.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''extension.Sort,
+    'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''fail.Sort,
+    'nil.TypeList, ''Strategy.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''failure.Sort, 'nil.TypeList, ''NarrowingApplyResult?.Sort, 'ctor.Attr],
     'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList,
-    ''NarrowingSearchResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort,
-    'nil.TypeList, ''Result4Tuple?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''failure.Sort, 'nil.TypeList, ''ResultPair?.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList, ''ResultTriple?.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList,
-    ''SmtResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort,
-    'nil.TypeList, ''Trace?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''failureIncomplete.Sort, 'nil.TypeList, ''NarrowingApplyResult?.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''failureIncomplete.Sort, 'nil.TypeList,
     ''NarrowingSearchPathResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''failureIncomplete.Sort, 'nil.TypeList, ''NarrowingSearchResult?.Sort,
+    ''failure.Sort, 'nil.TypeList, ''NarrowingSearchResult?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList, ''Result4Tuple?.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList,
+    ''ResultPair?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort,
+    'nil.TypeList, ''ResultTriple?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''failure.Sort, 'nil.TypeList, ''SmtResult?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList, ''Trace?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''failureIncomplete.Sort, 'nil.TypeList,
+    ''NarrowingApplyResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''failureIncomplete.Sort, 'nil.TypeList, ''NarrowingSearchPathResult?.Sort,
     'ctor.Attr], 'op_:_->_`[_`].[''failureIncomplete.Sort, 'nil.TypeList,
-    ''ResultTriple?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''false.Sort,
-    'nil.TypeList, ''Bool.Sort, '__['ctor.Attr, 'special['id-hook[
-    ''SystemFalse.Sort, 'nil.TypeList]]]], 'op_:_->_`[_`].[''filter.Sort,
-    'nil.TypeList, ''VariantOption.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''find.Sort, '__[''String.Sort, ''String.Sort, ''Nat.Sort],
+    ''NarrowingSearchResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''failureIncomplete.Sort, 'nil.TypeList, ''ResultTriple?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''false.Sort, 'nil.TypeList, ''Bool.Sort, '__['ctor.Attr,
+    'special['id-hook[''SystemFalse.Sort, 'nil.TypeList]]]], 'op_:_->_`[_`].[
+    ''filter.Sort, 'nil.TypeList, ''VariantOption.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''find.Sort, '__[''String.Sort, ''String.Sort, ''Nat.Sort],
     ''FindResult.Sort, 'special['__['id-hook[''StringOpSymbol.Sort,
     ''find.Sort], 'op-hook[''stringSymbol.Sort, ''<Strings>.Sort,
     'nil.TypeList, ''Char.Sort], 'op-hook[''succSymbol.Sort, ''s_.Sort,
@@ -11419,12 +11542,14 @@ result GroundTerm: 'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''EqCondition.Sort], ''Strategy.Sort, '__['ctor.Attr, 'prec['s_^21[
     '0.Zero]]]], 'op_:_->_`[_`].[''matchrew_s.t._by_.Constant, '__[''Term.Sort,
     ''EqCondition.Sort, ''UsingPairSet.Sort], ''Strategy.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''max.Sort, '__[''Nat.Sort, ''Nat.Sort], ''Nat.Sort, '__[
-    'assoc.Attr, 'comm.Attr, 'special['__['id-hook[''ACU_NumberOpSymbol.Sort,
-    ''max.Sort], 'op-hook[''succSymbol.Sort, ''s_.Sort, ''Nat.Sort,
-    ''NzNat.Sort]]]]], 'op_:_->_`[_`].[''max.Sort, '__[''NzNat.Sort,
-    ''Nat.Sort], ''NzNat.Sort, '__['assoc.Attr, 'comm.Attr, 'special['__[
-    'id-hook[''ACU_NumberOpSymbol.Sort, ''max.Sort], 'op-hook[
+    'op_:_->_`[_`].[''matchrew_s.t._with`weight_by_.Constant, '__[''Term.Sort,
+    ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort], ''Strategy.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''max.Sort, '__[''Nat.Sort, ''Nat.Sort],
+    ''Nat.Sort, '__['assoc.Attr, 'comm.Attr, 'special['__['id-hook[
+    ''ACU_NumberOpSymbol.Sort, ''max.Sort], 'op-hook[''succSymbol.Sort,
+    ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]]], 'op_:_->_`[_`].[''max.Sort, '__[
+    ''NzNat.Sort, ''Nat.Sort], ''NzNat.Sort, '__['assoc.Attr, 'comm.Attr,
+    'special['__['id-hook[''ACU_NumberOpSymbol.Sort, ''max.Sort], 'op-hook[
     ''succSymbol.Sort, ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]]],
     'op_:_->_`[_`].[''maximalAritySet.Sort, '__[''`[Module`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind], ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, 'special[
     '__['id-hook[''MetaLevelOpSymbol.Sort, ''metaMaximalAritySet.Sort],
@@ -11632,15 +11757,30 @@ result GroundTerm: 'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''Strategy.Sort, ''Strategy.Sort], 'op-hook[''testStratSymbol.Sort,
     ''test.Sort, ''Strategy.Sort, ''Strategy.Sort], 'op-hook[
     ''tryStratSymbol.Sort, ''try.Sort, ''Strategy.Sort, ''Strategy.Sort],
+    'op-hook[''choiceStratSymbol.Sort, ''choice.Sort, ''ChoiceMap.Sort,
+    ''Strategy.Sort], 'op-hook[''sampleStratSymbol.Sort,
+    ''sample_:=_in_.Variable, '__[''Variable.Sort, ''Term.Sort,
+    ''Strategy.Sort], ''Strategy.Sort], 'op-hook[
+    ''matchrewWeightStratSymbol.Sort, ''matchrew_s.t._with`weight_by_.Constant,
+    '__[''Term.Sort, ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort],
+    ''Strategy.Sort], 'op-hook[''xmatchrewWeightStratSymbol.Sort,
+    ''xmatchrew_s.t._with`weight_by_.Constant, '__[''Term.Sort,
+    ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort], ''Strategy.Sort],
+    'op-hook[''amatchrewWeightStratSymbol.Sort,
+    ''amatchrew_s.t._with`weight_by_.Constant, '__[''Term.Sort,
+    ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort], ''Strategy.Sort],
     'op-hook[''usingStratSymbol.Sort, ''_using_.Sort, '__[''Variable.Sort,
     ''Strategy.Sort], ''UsingPair.Sort], 'op-hook[''usingListStratSymbol.Sort,
     ''_`,_.Qid, '__[''UsingPairSet.Sort, ''UsingPairSet.Sort],
-    ''UsingPairSet.Sort], 'op-hook[''emptyStratListSymbol.Sort, ''empty.Sort,
-    'nil.TypeList, ''StrategyList.Sort], 'op-hook[''stratListSymbol.Sort,
-    ''_`,_.Qid, '__[''StrategyList.Sort, ''StrategyList.Sort],
-    ''StrategyList.Sort], 'op-hook[''headerSymbol.Sort, ''_`{_`}.Sort, '__[
-    ''Qid.Sort, ''ParameterDeclList.Sort], ''Header.Sort], 'op-hook[
-    ''parameterDeclSymbol.Sort, ''_::_.Variable, '__[''Sort.Sort,
+    ''UsingPairSet.Sort], 'op-hook[''choiceEntrySymbol.Sort, ''_:_.Variable,
+    '__[''Term.Sort, ''Strategy.Sort], ''ChoiceEntry.Sort], 'op-hook[
+    ''choiceMapSymbol.Sort, ''_`,_.Qid, '__[''ChoiceMap.Sort,
+    ''ChoiceMap.Sort], ''ChoiceMap.Sort], 'op-hook[''emptyStratListSymbol.Sort,
+    ''empty.Sort, 'nil.TypeList, ''StrategyList.Sort], 'op-hook[
+    ''stratListSymbol.Sort, ''_`,_.Qid, '__[''StrategyList.Sort,
+    ''StrategyList.Sort], ''StrategyList.Sort], 'op-hook[''headerSymbol.Sort,
+    ''_`{_`}.Sort, '__[''Qid.Sort, ''ParameterDeclList.Sort], ''Header.Sort],
+    'op-hook[''parameterDeclSymbol.Sort, ''_::_.Variable, '__[''Sort.Sort,
     ''ModuleExpression.Sort], ''ParameterDecl.Sort], 'op-hook[
     ''parameterDeclListSymbol.Sort, ''_`,_.Qid, '__[''ParameterDeclList.Sort,
     ''ParameterDeclList.Sort], ''ParameterDeclList.Sort], 'op-hook[
@@ -12179,8 +12319,10 @@ result GroundTerm: 'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     'op_:_->_`[_`].[''sameKind.Sort, '__[''`[Module`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind], ''`[Bool`].Kind, 'special['__['id-hook[
     ''MetaLevelOpSymbol.Sort, ''metaSameKind.Sort], 'op-hook[''shareWith.Sort,
     ''metaReduce.Sort, '__[''Module.Sort, ''ModuleExpression.Sort],
-    ''ResultPair?.Sort]]]], 'op_:_->_`[_`].[''sd.Sort, '__[''Nat.Sort,
-    ''Nat.Sort], ''Nat.Sort, '__['comm.Attr, 'special['__['id-hook[
+    ''ResultPair?.Sort]]]], 'op_:_->_`[_`].[''sample_:=_in_.Variable, '__[
+    ''Variable.Sort, ''Term.Sort, ''Strategy.Sort], ''Strategy.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''sd.Sort, '__[''Nat.Sort, ''Nat.Sort],
+    ''Nat.Sort, '__['comm.Attr, 'special['__['id-hook[
     ''CUI_NumberOpSymbol.Sort, ''sd.Sort], 'op-hook[''succSymbol.Sort,
     ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]]], 'op_:_->_`[_`].[
     ''sd_:=_`[_`]..Qid, '__[''CallStrategy.Sort, ''Strategy.Sort,
@@ -12338,9 +12480,11 @@ result GroundTerm: 'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''EqCondition.Sort], ''Strategy.Sort, '__['ctor.Attr, 'prec['s_^21[
     '0.Zero]]]], 'op_:_->_`[_`].[''xmatchrew_s.t._by_.Constant, '__[
     ''Term.Sort, ''EqCondition.Sort, ''UsingPairSet.Sort], ''Strategy.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''|_|.Sort, ''NeQidSet.Sort, ''NzNat.Sort,
-    'none.AttrSet], 'op_:_->_`[_`].[''|_|.Sort, ''QidSet.Sort, ''Nat.Sort,
-    'none.AttrSet]], 'none.MembAxSet, '__['eq_=_`[_`].['_`[_`][
+    'ctor.Attr], 'op_:_->_`[_`].[''xmatchrew_s.t._with`weight_by_.Constant,
+    '__[''Term.Sort, ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort],
+    ''Strategy.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''|_|.Sort, ''NeQidSet.Sort,
+    ''NzNat.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''|_|.Sort, ''QidSet.Sort,
+    ''Nat.Sort, 'none.AttrSet]], 'none.MembAxSet, '__['eq_=_`[_`].['_`[_`][
     ''$applySubstitution.Sort, '_`,_[''Q:Qid.Variable,
     ''S:Substitution.Variable]], ''Q:Qid.Variable, 'owise.Attr], 'eq_=_`[_`].[
     '_`[_`][''$applySubstitution.Sort, '_`,_[''V:Variable.Variable, '_`[_`][
@@ -13263,15 +13407,15 @@ rewrites: 3
 result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     'nil.ImportList, '_;_[''Assignment.Sort, ''Attr.Sort, ''AttrSet.Sort,
     ''Bool.Sort, ''Bound.Sort, ''CallStrategy.Sort, ''Char.Sort,
-    ''Condition.Sort, ''Constant.Sort, ''Context.Sort, ''EmptyCommaList.Sort,
-    ''EmptyQidSet.Sort, ''EqCondition.Sort, ''Equation.Sort,
-    ''EquationSet.Sort, ''Expression.Sort, ''FModule.Sort, ''FTheory.Sort,
-    ''FindResult.Sort, ''GTermList.Sort, ''GroundTerm.Sort,
-    ''GroundTermList.Sort, ''Header.Sort, ''Hook.Sort, ''HookList.Sort,
-    ''Import.Sort, ''ImportList.Sort, ''Kind.Sort, ''KindSet.Sort,
-    ''MatchOrUnificationPair.Sort, ''MatchPair.Sort, ''MatchPair?.Sort,
-    ''MatchingProblem.Sort, ''MembAx.Sort, ''MembAxSet.Sort, ''Module.Sort,
-    ''ModuleExpression.Sort, ''NarrowingApplyResult.Sort,
+    ''ChoiceEntry.Sort, ''ChoiceMap.Sort, ''Condition.Sort, ''Constant.Sort,
+    ''Context.Sort, ''EmptyCommaList.Sort, ''EmptyQidSet.Sort,
+    ''EqCondition.Sort, ''Equation.Sort, ''EquationSet.Sort, ''Expression.Sort,
+    ''FModule.Sort, ''FTheory.Sort, ''FindResult.Sort, ''GTermList.Sort,
+    ''GroundTerm.Sort, ''GroundTermList.Sort, ''Header.Sort, ''Hook.Sort,
+    ''HookList.Sort, ''Import.Sort, ''ImportList.Sort, ''Kind.Sort,
+    ''KindSet.Sort, ''MatchOrUnificationPair.Sort, ''MatchPair.Sort,
+    ''MatchPair?.Sort, ''MatchingProblem.Sort, ''MembAx.Sort, ''MembAxSet.Sort,
+    ''Module.Sort, ''ModuleExpression.Sort, ''NarrowingApplyResult.Sort,
     ''NarrowingApplyResult?.Sort, ''NarrowingSearchPathResult.Sort,
     ''NarrowingSearchPathResult?.Sort, ''NarrowingSearchResult.Sort,
     ''NarrowingSearchResult?.Sort, ''NarrowingStep.Sort, ''NarrowingTrace.Sort,
@@ -13305,19 +13449,19 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''View.Sort, ''ViewExpression.Sort, ''Zero.Sort], '__['subsort_<_.[
     ''Assignment.Sort, ''Substitution.Sort], 'subsort_<_.[''Attr.Sort,
     ''AttrSet.Sort], 'subsort_<_.[''CallStrategy.Sort, ''Strategy.Sort],
-    'subsort_<_.[''Char.Sort, ''String.Sort], 'subsort_<_.[''Constant.Sort,
-    ''GroundTerm.Sort], 'subsort_<_.[''Constant.Sort, ''TermQid.Sort],
-    'subsort_<_.[''Context.Sort, ''NeCTermList.Sort], 'subsort_<_.[
-    ''EmptyCommaList.Sort, ''GroundTermList.Sort], 'subsort_<_.[
-    ''EmptyCommaList.Sort, ''ParameterList.Sort], 'subsort_<_.[
-    ''EmptyQidSet.Sort, ''KindSet.Sort], 'subsort_<_.[''EmptyQidSet.Sort,
-    ''SortSet.Sort], 'subsort_<_.[''EmptyQidSet.Sort, ''VariableSet.Sort],
-    'subsort_<_.[''EqCondition.Sort, ''Condition.Sort], 'subsort_<_.[
-    ''Equation.Sort, ''EquationSet.Sort], 'subsort_<_.[''Expression.Sort,
-    ''ModuleExpression.Sort], 'subsort_<_.[''Expression.Sort,
-    ''ViewExpression.Sort], 'subsort_<_.[''FModule.Sort, ''SModule.Sort],
-    'subsort_<_.[''FTheory.Sort, ''STheory.Sort], 'subsort_<_.[
-    ''GroundTerm.Sort, ''NeGroundTermList.Sort], 'subsort_<_.[
+    'subsort_<_.[''Char.Sort, ''String.Sort], 'subsort_<_.[''ChoiceEntry.Sort,
+    ''ChoiceMap.Sort], 'subsort_<_.[''Constant.Sort, ''GroundTerm.Sort],
+    'subsort_<_.[''Constant.Sort, ''TermQid.Sort], 'subsort_<_.[''Context.Sort,
+    ''NeCTermList.Sort], 'subsort_<_.[''EmptyCommaList.Sort,
+    ''GroundTermList.Sort], 'subsort_<_.[''EmptyCommaList.Sort,
+    ''ParameterList.Sort], 'subsort_<_.[''EmptyQidSet.Sort, ''KindSet.Sort],
+    'subsort_<_.[''EmptyQidSet.Sort, ''SortSet.Sort], 'subsort_<_.[
+    ''EmptyQidSet.Sort, ''VariableSet.Sort], 'subsort_<_.[''EqCondition.Sort,
+    ''Condition.Sort], 'subsort_<_.[''Equation.Sort, ''EquationSet.Sort],
+    'subsort_<_.[''Expression.Sort, ''ModuleExpression.Sort], 'subsort_<_.[
+    ''Expression.Sort, ''ViewExpression.Sort], 'subsort_<_.[''FModule.Sort,
+    ''SModule.Sort], 'subsort_<_.[''FTheory.Sort, ''STheory.Sort],
+    'subsort_<_.[''GroundTerm.Sort, ''NeGroundTermList.Sort], 'subsort_<_.[
     ''GroundTerm.Sort, ''Term.Sort], 'subsort_<_.[''GroundTermList.Sort,
     ''TermList.Sort], 'subsort_<_.[''Hook.Sort, ''NeHookList.Sort],
     'subsort_<_.[''Import.Sort, ''ImportList.Sort], 'subsort_<_.[''Kind.Sort,
@@ -13467,6 +13611,8 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''EqCondition.Sort, '__['ctor.Attr, 'prec['s_^71['0.Zero]]]],
     'op_:_->_`[_`].[''_:_.Variable, '__[''Term.Sort, ''Sort.Sort],
     ''EqCondition.Sort, '__['ctor.Attr, 'prec['s_^71['0.Zero]]]],
+    'op_:_->_`[_`].[''_:_.Variable, '__[''Term.Sort, ''Strategy.Sort],
+    ''ChoiceEntry.Sort, '__['ctor.Attr, 'prec['s_^21['0.Zero]]]],
     'op_:_->_`[_`].[''_;_.Sort, '__[''EmptyQidSet.Sort, ''EmptyQidSet.Sort],
     ''EmptyQidSet.Sort, '__['assoc.Attr, 'comm.Attr, 'ctor.Attr, 'id[
     ''none.EmptyQidSet.Constant], 'prec['s_^43['0.Zero]]]], 'op_:_->_`[_`].[
@@ -13659,7 +13805,9 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     '0.Zero]]]], 'op_:_->_`[_`].[''__.Sort, '__[''VariantOptionSet.Sort,
     ''VariantOptionSet.Sort], ''VariantOptionSet.Sort, '__['assoc.Attr,
     'comm.Attr, 'ctor.Attr, 'id[''none.VariantOptionSet.Constant]]],
-    'op_:_->_`[_`].[''_`,_.Qid, '__[''EmptyCommaList.Sort,
+    'op_:_->_`[_`].[''_`,_.Qid, '__[''ChoiceMap.Sort, ''ChoiceMap.Sort],
+    ''ChoiceMap.Sort, '__['assoc.Attr, 'comm.Attr, 'ctor.Attr, 'prec['s_^61[
+    '0.Zero]]]], 'op_:_->_`[_`].[''_`,_.Qid, '__[''EmptyCommaList.Sort,
     ''EmptyCommaList.Sort], ''EmptyCommaList.Sort, '__['assoc.Attr, 'ctor.Attr,
     'id[''empty.EmptyCommaList.Constant], 'prec['s_^121['0.Zero]], 'gather['__[
     ''e.Sort, ''E.Sort]]]], 'op_:_->_`[_`].[''_`,_.Qid, '__[''GTermList.Sort,
@@ -13839,93 +13987,96 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''Strategy.Sort, '__['ctor.Attr, 'prec['s_^21['0.Zero]]]], 'op_:_->_`[_`].[
     ''amatchrew_s.t._by_.Constant, '__[''Term.Sort, ''EqCondition.Sort,
     ''UsingPairSet.Sort], ''Strategy.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''ambiguity.Sort, '__[''ResultPair.Sort, ''ResultPair.Sort],
-    ''ResultPair?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''ambiguity.Sort, '__[
-    ''Strategy.Sort, ''Strategy.Sort], ''Strategy?.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''anyType.Sort, 'nil.TypeList, ''Type?.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''append.Sort, '__[''NatList.Sort, ''NatList.Sort],
-    ''NatList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[
-    ''NatList.Sort, ''NeNatList.Sort], ''NeNatList.Sort, 'none.AttrSet],
-    'op_:_->_`[_`].[''append.Sort, '__[''NeNatList.Sort, ''NatList.Sort],
-    ''NeNatList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[
-    ''NeQidList.Sort, ''QidList.Sort], ''NeQidList.Sort, 'none.AttrSet],
-    'op_:_->_`[_`].[''append.Sort, '__[''QidList.Sort, ''NeQidList.Sort],
-    ''NeQidList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[
-    ''QidList.Sort, ''QidList.Sort], ''QidList.Sort, 'none.AttrSet],
-    'op_:_->_`[_`].[''applySubstitution.Sort, '__[''Module.Sort, ''Term.Sort,
-    ''Substitution.Sort], ''Term.Sort, 'none.AttrSet], 'op_:_->_`[_`].[
-    ''ascii.Sort, ''Char.Sort, ''Nat.Sort, 'special['__['id-hook[
-    ''StringOpSymbol.Sort, ''ascii.Sort], 'op-hook[''stringSymbol.Sort,
-    ''<Strings>.Sort, 'nil.TypeList, ''Char.Sort], 'op-hook[''succSymbol.Sort,
-    ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]], 'op_:_->_`[_`].[''assoc.Sort,
-    'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''breadthFirst.Sort, 'nil.TypeList, ''SrewriteOption.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''ceq_=_if_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort,
-    ''EqCondition.Sort, ''AttrSet.Sort], ''Equation.Sort, '__['ctor.Attr,
-    'format['__[''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort,
-    ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[
-    ''char.Sort, ''`[FindResult`,NatList`,Bound`,Parent`].Kind,
+    ''amatchrew_s.t._with`weight_by_.Constant, '__[''Term.Sort,
+    ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort], ''Strategy.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''ambiguity.Sort, '__[''ResultPair.Sort,
+    ''ResultPair.Sort], ''ResultPair?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''ambiguity.Sort, '__[''Strategy.Sort, ''Strategy.Sort], ''Strategy?.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''anyType.Sort, 'nil.TypeList, ''Type?.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''append.Sort, '__[''NatList.Sort,
+    ''NatList.Sort], ''NatList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[
+    ''append.Sort, '__[''NatList.Sort, ''NeNatList.Sort], ''NeNatList.Sort,
+    'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[''NeNatList.Sort,
+    ''NatList.Sort], ''NeNatList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[
+    ''append.Sort, '__[''NeQidList.Sort, ''QidList.Sort], ''NeQidList.Sort,
+    'none.AttrSet], 'op_:_->_`[_`].[''append.Sort, '__[''QidList.Sort,
+    ''NeQidList.Sort], ''NeQidList.Sort, 'none.AttrSet], 'op_:_->_`[_`].[
+    ''append.Sort, '__[''QidList.Sort, ''QidList.Sort], ''QidList.Sort,
+    'none.AttrSet], 'op_:_->_`[_`].[''applySubstitution.Sort, '__[
+    ''Module.Sort, ''Term.Sort, ''Substitution.Sort], ''Term.Sort,
+    'none.AttrSet], 'op_:_->_`[_`].[''ascii.Sort, ''Char.Sort, ''Nat.Sort,
+    'special['__['id-hook[''StringOpSymbol.Sort, ''ascii.Sort], 'op-hook[
+    ''stringSymbol.Sort, ''<Strings>.Sort, 'nil.TypeList, ''Char.Sort],
+    'op-hook[''succSymbol.Sort, ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]],
+    'op_:_->_`[_`].[''assoc.Sort, 'nil.TypeList, ''Attr.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''breadthFirst.Sort, 'nil.TypeList, ''SrewriteOption.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''ceq_=_if_`[_`]..Qid, '__[''Term.Sort,
+    ''Term.Sort, ''EqCondition.Sort, ''AttrSet.Sort], ''Equation.Sort, '__[
+    'ctor.Attr, 'format['__[''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort,
+    ''d.Sort, ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]],
+    'op_:_->_`[_`].[''char.Sort, ''`[FindResult`,NatList`,Bound`,Parent`].Kind,
     ''`[String`].Kind, 'special['__['id-hook[''StringOpSymbol.Sort,
     ''char.Sort], 'op-hook[''stringSymbol.Sort, ''<Strings>.Sort,
     'nil.TypeList, ''Char.Sort], 'op-hook[''succSymbol.Sort, ''s_.Sort,
-    ''Nat.Sort, ''NzNat.Sort]]]], 'op_:_->_`[_`].[''cmb_:_if_`[_`]..Qid, '__[
-    ''Term.Sort, ''Sort.Sort, ''EqCondition.Sort, ''AttrSet.Sort],
-    ''MembAx.Sort, '__['ctor.Attr, 'format['__[''d.Sort, ''d.Sort, ''d.Sort,
-    ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort,
-    ''d.Sort]]]], 'op_:_->_`[_`].[''comm.Sort, 'nil.TypeList, ''Attr.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''completeName.Sort, '__[''`[Module`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind], ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, 'special['__['id-hook[
-    ''MetaLevelOpSymbol.Sort, ''metaCompleteName.Sort], 'op-hook[
-    ''shareWith.Sort, ''metaReduce.Sort, '__[''Module.Sort,
-    ''ModuleExpression.Sort], ''ResultPair?.Sort]]]], 'op_:_->_`[_`].[
-    ''config.Sort, 'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''crl_=>_if_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort, ''Condition.Sort,
-    ''AttrSet.Sort], ''Rule.Sort, '__['ctor.Attr, 'format['__[''d.Sort,
+    ''Nat.Sort, ''NzNat.Sort]]]], 'op_:_->_`[_`].[''choice.Sort,
+    ''ChoiceMap.Sort, ''Strategy.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''cmb_:_if_`[_`]..Qid, '__[''Term.Sort, ''Sort.Sort, ''EqCondition.Sort,
+    ''AttrSet.Sort], ''MembAx.Sort, '__['ctor.Attr, 'format['__[''d.Sort,
     ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort,
-    ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[''csd_:=_if_`[_`]..Qid,
-    '__[''CallStrategy.Sort, ''Strategy.Sort, ''EqCondition.Sort,
-    ''AttrSet.Sort], ''StratDefinition.Sort, '__['ctor.Attr, 'format['__[
-    ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort,
-    ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[''ctor.Sort,
-    'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''delay.Sort,
-    'nil.TypeList, ''VariantOption.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''delete.Sort, '__[''Qid.Sort, ''QidSet.Sort], ''QidSet.Sort,
-    'none.AttrSet], 'op_:_->_`[_`].[''depthFirst.Sort, 'nil.TypeList,
-    ''SrewriteOption.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''downTerm.Sort, '__[
-    ''Term.Sort, ''Universal.Sort], ''Universal.Sort, '__['poly['__['s_^2[
-    '0.Zero], '0.Zero]], 'special['__['id-hook[''MetaLevelOpSymbol.Sort,
-    ''metaDownTerm.Sort], 'op-hook[''shareWith.Sort, ''metaReduce.Sort, '__[
-    ''Module.Sort, ''ModuleExpression.Sort], ''ResultPair?.Sort]]]]],
-    'op_:_->_`[_`].[''empty.Sort, 'nil.TypeList, ''EmptyCommaList.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''empty.Sort, 'nil.TypeList,
-    ''GroundTermList.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''empty.Sort,
-    'nil.TypeList, ''StrategyList.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''eq_=_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort, ''AttrSet.Sort],
-    ''Equation.Sort, '__['ctor.Attr, 'format['__[''d.Sort, ''d.Sort, ''d.Sort,
+    ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[''comm.Sort,
+    'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''completeName.Sort, '__[''`[Module`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind], ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, 'special['__['id-hook[''MetaLevelOpSymbol.Sort,
+    ''metaCompleteName.Sort], 'op-hook[''shareWith.Sort, ''metaReduce.Sort,
+    '__[''Module.Sort, ''ModuleExpression.Sort], ''ResultPair?.Sort]]]],
+    'op_:_->_`[_`].[''config.Sort, 'nil.TypeList, ''Attr.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''crl_=>_if_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort,
+    ''Condition.Sort, ''AttrSet.Sort], ''Rule.Sort, '__['ctor.Attr, 'format[
+    '__[''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort,
+    ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]], 'op_:_->_`[_`].[
+    ''csd_:=_if_`[_`]..Qid, '__[''CallStrategy.Sort, ''Strategy.Sort,
+    ''EqCondition.Sort, ''AttrSet.Sort], ''StratDefinition.Sort, '__[
+    'ctor.Attr, 'format['__[''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort, ''d.Sort,
     ''d.Sort, ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort]]]],
-    'op_:_->_`[_`].[''extending_..Qid, ''ModuleExpression.Sort, ''Import.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''extension.Sort, 'nil.TypeList, ''Attr.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''fail.Sort, 'nil.TypeList, ''Strategy.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList,
-    ''NarrowingApplyResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort,
-    'nil.TypeList, ''NarrowingSearchPathResult?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''ctor.Sort, 'nil.TypeList, ''Attr.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''delay.Sort, 'nil.TypeList, ''VariantOption.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''delete.Sort, '__[''Qid.Sort, ''QidSet.Sort],
+    ''QidSet.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''depthFirst.Sort,
+    'nil.TypeList, ''SrewriteOption.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''downTerm.Sort, '__[''Term.Sort, ''Universal.Sort], ''Universal.Sort, '__[
+    'poly['__['s_^2['0.Zero], '0.Zero]], 'special['__['id-hook[
+    ''MetaLevelOpSymbol.Sort, ''metaDownTerm.Sort], 'op-hook[''shareWith.Sort,
+    ''metaReduce.Sort, '__[''Module.Sort, ''ModuleExpression.Sort],
+    ''ResultPair?.Sort]]]]], 'op_:_->_`[_`].[''empty.Sort, 'nil.TypeList,
+    ''EmptyCommaList.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''empty.Sort,
+    'nil.TypeList, ''GroundTermList.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''empty.Sort, 'nil.TypeList, ''StrategyList.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''eq_=_`[_`]..Qid, '__[''Term.Sort, ''Term.Sort,
+    ''AttrSet.Sort], ''Equation.Sort, '__['ctor.Attr, 'format['__[''d.Sort,
+    ''d.Sort, ''d.Sort, ''d.Sort, ''s.Sort, ''d.Sort, ''d.Sort, ''s.Sort,
+    ''d.Sort]]]], 'op_:_->_`[_`].[''extending_..Qid, ''ModuleExpression.Sort,
+    ''Import.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''extension.Sort,
+    'nil.TypeList, ''Attr.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''fail.Sort,
+    'nil.TypeList, ''Strategy.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''failure.Sort, 'nil.TypeList, ''NarrowingApplyResult?.Sort, 'ctor.Attr],
     'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList,
-    ''NarrowingSearchResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort,
-    'nil.TypeList, ''Result4Tuple?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''failure.Sort, 'nil.TypeList, ''ResultPair?.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList, ''ResultTriple?.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList,
-    ''SmtResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort,
-    'nil.TypeList, ''Trace?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''failureIncomplete.Sort, 'nil.TypeList, ''NarrowingApplyResult?.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''failureIncomplete.Sort, 'nil.TypeList,
     ''NarrowingSearchPathResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''failureIncomplete.Sort, 'nil.TypeList, ''NarrowingSearchResult?.Sort,
+    ''failure.Sort, 'nil.TypeList, ''NarrowingSearchResult?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList, ''Result4Tuple?.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList,
+    ''ResultPair?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''failure.Sort,
+    'nil.TypeList, ''ResultTriple?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''failure.Sort, 'nil.TypeList, ''SmtResult?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''failure.Sort, 'nil.TypeList, ''Trace?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''failureIncomplete.Sort, 'nil.TypeList,
+    ''NarrowingApplyResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''failureIncomplete.Sort, 'nil.TypeList, ''NarrowingSearchPathResult?.Sort,
     'ctor.Attr], 'op_:_->_`[_`].[''failureIncomplete.Sort, 'nil.TypeList,
-    ''ResultTriple?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''false.Sort,
-    'nil.TypeList, ''Bool.Sort, '__['ctor.Attr, 'special['id-hook[
-    ''SystemFalse.Sort, 'nil.TypeList]]]], 'op_:_->_`[_`].[''filter.Sort,
-    'nil.TypeList, ''VariantOption.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
-    ''find.Sort, '__[''String.Sort, ''String.Sort, ''Nat.Sort],
+    ''NarrowingSearchResult?.Sort, 'ctor.Attr], 'op_:_->_`[_`].[
+    ''failureIncomplete.Sort, 'nil.TypeList, ''ResultTriple?.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''false.Sort, 'nil.TypeList, ''Bool.Sort, '__['ctor.Attr,
+    'special['id-hook[''SystemFalse.Sort, 'nil.TypeList]]]], 'op_:_->_`[_`].[
+    ''filter.Sort, 'nil.TypeList, ''VariantOption.Sort, 'ctor.Attr],
+    'op_:_->_`[_`].[''find.Sort, '__[''String.Sort, ''String.Sort, ''Nat.Sort],
     ''FindResult.Sort, 'special['__['id-hook[''StringOpSymbol.Sort,
     ''find.Sort], 'op-hook[''stringSymbol.Sort, ''<Strings>.Sort,
     'nil.TypeList, ''Char.Sort], 'op-hook[''succSymbol.Sort, ''s_.Sort,
@@ -14119,12 +14270,14 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''EqCondition.Sort], ''Strategy.Sort, '__['ctor.Attr, 'prec['s_^21[
     '0.Zero]]]], 'op_:_->_`[_`].[''matchrew_s.t._by_.Constant, '__[''Term.Sort,
     ''EqCondition.Sort, ''UsingPairSet.Sort], ''Strategy.Sort, 'ctor.Attr],
-    'op_:_->_`[_`].[''max.Sort, '__[''Nat.Sort, ''Nat.Sort], ''Nat.Sort, '__[
-    'assoc.Attr, 'comm.Attr, 'special['__['id-hook[''ACU_NumberOpSymbol.Sort,
-    ''max.Sort], 'op-hook[''succSymbol.Sort, ''s_.Sort, ''Nat.Sort,
-    ''NzNat.Sort]]]]], 'op_:_->_`[_`].[''max.Sort, '__[''NzNat.Sort,
-    ''Nat.Sort], ''NzNat.Sort, '__['assoc.Attr, 'comm.Attr, 'special['__[
-    'id-hook[''ACU_NumberOpSymbol.Sort, ''max.Sort], 'op-hook[
+    'op_:_->_`[_`].[''matchrew_s.t._with`weight_by_.Constant, '__[''Term.Sort,
+    ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort], ''Strategy.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''max.Sort, '__[''Nat.Sort, ''Nat.Sort],
+    ''Nat.Sort, '__['assoc.Attr, 'comm.Attr, 'special['__['id-hook[
+    ''ACU_NumberOpSymbol.Sort, ''max.Sort], 'op-hook[''succSymbol.Sort,
+    ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]]], 'op_:_->_`[_`].[''max.Sort, '__[
+    ''NzNat.Sort, ''Nat.Sort], ''NzNat.Sort, '__['assoc.Attr, 'comm.Attr,
+    'special['__['id-hook[''ACU_NumberOpSymbol.Sort, ''max.Sort], 'op-hook[
     ''succSymbol.Sort, ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]]],
     'op_:_->_`[_`].[''maximalAritySet.Sort, '__[''`[Module`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind], ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, 'special[
     '__['id-hook[''MetaLevelOpSymbol.Sort, ''metaMaximalAritySet.Sort],
@@ -14332,15 +14485,30 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''Strategy.Sort, ''Strategy.Sort], 'op-hook[''testStratSymbol.Sort,
     ''test.Sort, ''Strategy.Sort, ''Strategy.Sort], 'op-hook[
     ''tryStratSymbol.Sort, ''try.Sort, ''Strategy.Sort, ''Strategy.Sort],
+    'op-hook[''choiceStratSymbol.Sort, ''choice.Sort, ''ChoiceMap.Sort,
+    ''Strategy.Sort], 'op-hook[''sampleStratSymbol.Sort,
+    ''sample_:=_in_.Variable, '__[''Variable.Sort, ''Term.Sort,
+    ''Strategy.Sort], ''Strategy.Sort], 'op-hook[
+    ''matchrewWeightStratSymbol.Sort, ''matchrew_s.t._with`weight_by_.Constant,
+    '__[''Term.Sort, ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort],
+    ''Strategy.Sort], 'op-hook[''xmatchrewWeightStratSymbol.Sort,
+    ''xmatchrew_s.t._with`weight_by_.Constant, '__[''Term.Sort,
+    ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort], ''Strategy.Sort],
+    'op-hook[''amatchrewWeightStratSymbol.Sort,
+    ''amatchrew_s.t._with`weight_by_.Constant, '__[''Term.Sort,
+    ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort], ''Strategy.Sort],
     'op-hook[''usingStratSymbol.Sort, ''_using_.Sort, '__[''Variable.Sort,
     ''Strategy.Sort], ''UsingPair.Sort], 'op-hook[''usingListStratSymbol.Sort,
     ''_`,_.Qid, '__[''UsingPairSet.Sort, ''UsingPairSet.Sort],
-    ''UsingPairSet.Sort], 'op-hook[''emptyStratListSymbol.Sort, ''empty.Sort,
-    'nil.TypeList, ''StrategyList.Sort], 'op-hook[''stratListSymbol.Sort,
-    ''_`,_.Qid, '__[''StrategyList.Sort, ''StrategyList.Sort],
-    ''StrategyList.Sort], 'op-hook[''headerSymbol.Sort, ''_`{_`}.Sort, '__[
-    ''Qid.Sort, ''ParameterDeclList.Sort], ''Header.Sort], 'op-hook[
-    ''parameterDeclSymbol.Sort, ''_::_.Variable, '__[''Sort.Sort,
+    ''UsingPairSet.Sort], 'op-hook[''choiceEntrySymbol.Sort, ''_:_.Variable,
+    '__[''Term.Sort, ''Strategy.Sort], ''ChoiceEntry.Sort], 'op-hook[
+    ''choiceMapSymbol.Sort, ''_`,_.Qid, '__[''ChoiceMap.Sort,
+    ''ChoiceMap.Sort], ''ChoiceMap.Sort], 'op-hook[''emptyStratListSymbol.Sort,
+    ''empty.Sort, 'nil.TypeList, ''StrategyList.Sort], 'op-hook[
+    ''stratListSymbol.Sort, ''_`,_.Qid, '__[''StrategyList.Sort,
+    ''StrategyList.Sort], ''StrategyList.Sort], 'op-hook[''headerSymbol.Sort,
+    ''_`{_`}.Sort, '__[''Qid.Sort, ''ParameterDeclList.Sort], ''Header.Sort],
+    'op-hook[''parameterDeclSymbol.Sort, ''_::_.Variable, '__[''Sort.Sort,
     ''ModuleExpression.Sort], ''ParameterDecl.Sort], 'op-hook[
     ''parameterDeclListSymbol.Sort, ''_`,_.Qid, '__[''ParameterDeclList.Sort,
     ''ParameterDeclList.Sort], ''ParameterDeclList.Sort], 'op-hook[
@@ -14879,8 +15047,10 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     'op_:_->_`[_`].[''sameKind.Sort, '__[''`[Module`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind, ''`[ModuleExpression`,ParameterList`,GTermList`,QidSet`,QidList`,TypeListSet`,Type?`,Header`].Kind], ''`[Bool`].Kind, 'special['__['id-hook[
     ''MetaLevelOpSymbol.Sort, ''metaSameKind.Sort], 'op-hook[''shareWith.Sort,
     ''metaReduce.Sort, '__[''Module.Sort, ''ModuleExpression.Sort],
-    ''ResultPair?.Sort]]]], 'op_:_->_`[_`].[''sd.Sort, '__[''Nat.Sort,
-    ''Nat.Sort], ''Nat.Sort, '__['comm.Attr, 'special['__['id-hook[
+    ''ResultPair?.Sort]]]], 'op_:_->_`[_`].[''sample_:=_in_.Variable, '__[
+    ''Variable.Sort, ''Term.Sort, ''Strategy.Sort], ''Strategy.Sort,
+    'ctor.Attr], 'op_:_->_`[_`].[''sd.Sort, '__[''Nat.Sort, ''Nat.Sort],
+    ''Nat.Sort, '__['comm.Attr, 'special['__['id-hook[
     ''CUI_NumberOpSymbol.Sort, ''sd.Sort], 'op-hook[''succSymbol.Sort,
     ''s_.Sort, ''Nat.Sort, ''NzNat.Sort]]]]], 'op_:_->_`[_`].[
     ''sd_:=_`[_`]..Qid, '__[''CallStrategy.Sort, ''Strategy.Sort,
@@ -15038,9 +15208,11 @@ result ResultPair: {'fmod_is_sorts_.____endfm[''META-LEVEL.Sort,
     ''EqCondition.Sort], ''Strategy.Sort, '__['ctor.Attr, 'prec['s_^21[
     '0.Zero]]]], 'op_:_->_`[_`].[''xmatchrew_s.t._by_.Constant, '__[
     ''Term.Sort, ''EqCondition.Sort, ''UsingPairSet.Sort], ''Strategy.Sort,
-    'ctor.Attr], 'op_:_->_`[_`].[''|_|.Sort, ''NeQidSet.Sort, ''NzNat.Sort,
-    'none.AttrSet], 'op_:_->_`[_`].[''|_|.Sort, ''QidSet.Sort, ''Nat.Sort,
-    'none.AttrSet]], 'none.MembAxSet, '__['eq_=_`[_`].['_`[_`][
+    'ctor.Attr], 'op_:_->_`[_`].[''xmatchrew_s.t._with`weight_by_.Constant,
+    '__[''Term.Sort, ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort],
+    ''Strategy.Sort, 'ctor.Attr], 'op_:_->_`[_`].[''|_|.Sort, ''NeQidSet.Sort,
+    ''NzNat.Sort, 'none.AttrSet], 'op_:_->_`[_`].[''|_|.Sort, ''QidSet.Sort,
+    ''Nat.Sort, 'none.AttrSet]], 'none.MembAxSet, '__['eq_=_`[_`].['_`[_`][
     ''$applySubstitution.Sort, '_`,_[''Q:Qid.Variable,
     ''S:Substitution.Variable]], ''Q:Qid.Variable, 'owise.Attr], 'eq_=_`[_`].[
     '_`[_`][''$applySubstitution.Sort, '_`,_[''V:Variable.Variable, '_`[_`][
