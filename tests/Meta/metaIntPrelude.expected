@@ -456,15 +456,30 @@ result Configuration: <> < me : User | pending(nil) > reducedTerm(me,
     ''Strategy.Sort, ''Strategy.Sort], 'op-hook[''testStratSymbol.Sort,
     ''test.Sort, ''Strategy.Sort, ''Strategy.Sort], 'op-hook[
     ''tryStratSymbol.Sort, ''try.Sort, ''Strategy.Sort, ''Strategy.Sort],
+    'op-hook[''choiceStratSymbol.Sort, ''choice.Sort, ''ChoiceMap.Sort,
+    ''Strategy.Sort], 'op-hook[''sampleStratSymbol.Sort,
+    ''sample_:=_in_.Variable, '__[''Variable.Sort, ''Term.Sort,
+    ''Strategy.Sort], ''Strategy.Sort], 'op-hook[
+    ''matchrewWeightStratSymbol.Sort, ''matchrew_s.t._with`weight_by_.Constant,
+    '__[''Term.Sort, ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort],
+    ''Strategy.Sort], 'op-hook[''xmatchrewWeightStratSymbol.Sort,
+    ''xmatchrew_s.t._with`weight_by_.Constant, '__[''Term.Sort,
+    ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort], ''Strategy.Sort],
+    'op-hook[''amatchrewWeightStratSymbol.Sort,
+    ''amatchrew_s.t._with`weight_by_.Constant, '__[''Term.Sort,
+    ''EqCondition.Sort, ''Term.Sort, ''UsingPairSet.Sort], ''Strategy.Sort],
     'op-hook[''usingStratSymbol.Sort, ''_using_.Sort, '__[''Variable.Sort,
     ''Strategy.Sort], ''UsingPair.Sort], 'op-hook[''usingListStratSymbol.Sort,
     ''_`,_.Qid, '__[''UsingPairSet.Sort, ''UsingPairSet.Sort],
-    ''UsingPairSet.Sort], 'op-hook[''emptyStratListSymbol.Sort, ''empty.Sort,
-    'nil.TypeList, ''StrategyList.Sort], 'op-hook[''stratListSymbol.Sort,
-    ''_`,_.Qid, '__[''StrategyList.Sort, ''StrategyList.Sort],
-    ''StrategyList.Sort], 'op-hook[''headerSymbol.Sort, ''_`{_`}.Sort, '__[
-    ''Qid.Sort, ''ParameterDeclList.Sort], ''Header.Sort], 'op-hook[
-    ''parameterDeclSymbol.Sort, ''_::_.Variable, '__[''Sort.Sort,
+    ''UsingPairSet.Sort], 'op-hook[''choiceEntrySymbol.Sort, ''_:_.Variable,
+    '__[''Term.Sort, ''Strategy.Sort], ''ChoiceEntry.Sort], 'op-hook[
+    ''choiceMapSymbol.Sort, ''_`,_.Qid, '__[''ChoiceMap.Sort,
+    ''ChoiceMap.Sort], ''ChoiceMap.Sort], 'op-hook[''emptyStratListSymbol.Sort,
+    ''empty.Sort, 'nil.TypeList, ''StrategyList.Sort], 'op-hook[
+    ''stratListSymbol.Sort, ''_`,_.Qid, '__[''StrategyList.Sort,
+    ''StrategyList.Sort], ''StrategyList.Sort], 'op-hook[''headerSymbol.Sort,
+    ''_`{_`}.Sort, '__[''Qid.Sort, ''ParameterDeclList.Sort], ''Header.Sort],
+    'op-hook[''parameterDeclSymbol.Sort, ''_::_.Variable, '__[''Sort.Sort,
     ''ModuleExpression.Sort], ''ParameterDecl.Sort], 'op-hook[
     ''parameterDeclListSymbol.Sort, ''_`,_.Qid, '__[''NeParameterDeclList.Sort,
     ''ParameterDeclList.Sort], ''NeParameterDeclList.Sort], 'op-hook[

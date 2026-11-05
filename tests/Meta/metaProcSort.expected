@@ -105,8 +105,9 @@ erewrite in SORT-TEST6 : <> < me : User | module: 'META-LEVEL >
     createInterpreter(interpreterManager, me, newProcess) .
 rewrites: 4
 result Configuration: <> < me : User | none > gotKinds(me, interpreter(0),
-    '`[AttrSet`] ; '`[Bool`] ; '`[Condition`] ; '`[EquationSet`] ;
-    '`[FindResult`,NatList`,Parent`,Bound`] ; '`[HookList`] ; '`[ImportList`] ;
+    '`[AttrSet`] ; '`[Bool`] ; '`[ChoiceMap`] ; '`[Condition`] ;
+    '`[EquationSet`] ; '`[FindResult`,NatList`,Parent`,Bound`] ; '`[HookList`]
+    ; '`[ImportList`] ;
     '`[MatchPair?`,UnificationPair?`,MatchOrUnificationPair`] ;
     '`[MatchingProblem`] ; '`[MembAxSet`] ; '`[Module`] ;
     '`[NarrowingApplyResult?`] ; '`[NarrowingSearchPathResult?`] ;
@@ -123,8 +124,8 @@ erewrite in SORT-TEST6 : <> < me : User | module: 'META-INTERPRETER >
     createInterpreter(interpreterManager, me, newProcess) .
 rewrites: 4
 result Configuration: <> < me : User | none > gotKinds(me, interpreter(0),
-    '`[AttrSet`] ; '`[AttributeSet`] ; '`[Bool`] ; '`[Cid`] ; '`[Condition`] ;
-    '`[Configuration`] ; '`[EquationSet`] ;
+    '`[AttrSet`] ; '`[AttributeSet`] ; '`[Bool`] ; '`[ChoiceMap`] ; '`[Cid`] ;
+    '`[Condition`] ; '`[Configuration`] ; '`[EquationSet`] ;
     '`[FindResult`,NatList`,Parent`,RewriteCount`,Bound`] ; '`[HookList`] ;
     '`[ImportList`] ; '`[InterpreterOptionSet`] ;
     '`[MatchPair?`,UnificationPair?`,MatchOrUnificationPair`] ;
